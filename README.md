@@ -1,82 +1,99 @@
-# Post-Quantum Readiness Toolkit
+# PQC-Compass: Post-Quantum Readiness Toolkit
 
-**A practical approach to cryptographic risk assessment and post-quantum migration planning.**
+PQC-Compass is an independent, practical resource for organisations preparing for the transition to post-quantum cryptography. It brings together assessment guidance, working templates, migration planning material and architecture references for security and technology teams.
 
-## Overview
+The project is deliberately documentation-based. It does not require organisations to install software, run agents, deploy a service or maintain external software dependencies.
 
-The transition to post-quantum cryptography is becoming an important consideration for organizations that depend on digital trust, long-term data confidentiality, and secure communications.
+## Who this is for
 
-Preparing for this transition requires more than identifying cryptographic algorithms. Organizations need visibility into where cryptography is used, an understanding of business and technology dependencies, and a clear process for prioritizing migration activities.
+The toolkit is intended for CISOs, security leaders, enterprise and solution architects, cryptography and PKI teams, application and infrastructure owners, technology risk professionals, procurement teams and internal audit.
 
-The Post-Quantum Readiness Toolkit provides a structured approach to assessing cryptographic exposure, evaluating organizational readiness, and developing a risk-based migration plan.
+## Start with the area you need
 
-## Objectives
+| Need | Resource |
+|---|---|
+| Understand the threat | [PQC fundamentals](docs/pqc-fundamentals.md) |
+| Review current standards | [Standards reference](docs/standards-reference.md) |
+| Assess organisational readiness | [Readiness questionnaire](assessment/pqc-readiness-questionnaire.md) |
+| Understand the scoring approach | [Assessment scoring guide](tools/pqc-assessment-scoring-guide.md) |
+| Build a cryptographic inventory | [Inventory guide](docs/cryptographic-inventory-guide.md) and [inventory CSV](templates/cryptographic-inventory.csv) |
+| Prioritise exposure | [Risk prioritisation matrix](assessment/pqc-risk-prioritization-matrix.md) |
+| Assess a supplier | [Vendor questionnaire](assessment/vendor-questionnaire.md) and [evidence checklist](assessment/vendor-evidence-checklist.md) |
+| Plan migration | [Migration roadmap](roadmap/pqc-migration-roadmap.md) and [migration playbook](roadmap/migration-playbook.md) |
+| Review architecture | [Enterprise reference architecture](architecture/enterprise-reference-architecture.md) |
+| Brief senior management | [CISO handbook](ciso/ciso-handbook.md) and [board briefing template](ciso/board-briefing-template.md) |
 
-- Establish visibility into cryptographic assets and dependencies.
-- Identify systems that require assessment for post-quantum migration.
-- Prioritize risks based on business impact, data sensitivity, and technical dependencies.
-- Support migration planning, governance, and executive oversight.
-- Track readiness through defined responsibilities and measurable progress indicators.
+## What the repository contains
 
-## Core Components
+### Assessment and discovery
+- Cryptographic inventory guidance and template.
+- Organisational readiness questionnaire and scoring guide.
+- Risk prioritisation methodology.
+- Architecture discovery checklist.
+- Vendor readiness questionnaire and evidence checklist.
 
-The toolkit is being developed around five practical capabilities:
+### Migration and architecture
+- Phased enterprise migration roadmap.
+- Migration planning playbook.
+- Enterprise reference architecture.
+- Guidance for cloud and hybrid environments.
+- PKI and certificate transition considerations.
+- Cryptographic agility guidance.
 
-1. **Cryptographic Inventory:** A structured template for identifying cryptographic assets, dependencies, ownership, and migration considerations.
-2. **PQC Readiness Assessment:** A questionnaire to evaluate organizational preparedness across governance, discovery, risk, technology, and planning.
-3. **Risk Prioritization:** An initial screening matrix to help prioritize cryptographic assets and dependencies for further assessment.
-4. **Migration Roadmap:** A phased approach to governance, discovery, assessment, architecture, testing, implementation, and continuous improvement.
-5. **Executive Reporting:** Suggested indicators to communicate readiness, dependencies, risks, and progress to leadership.
+### Governance and executive resources
+- CISO handbook.
+- Board briefing template.
+- Executive assessment report template.
+- Vendor assessment, data asset, action plan and decision log templates.
 
-### Project Resources
+## A suggested way to use the toolkit
 
-- [Cryptographic Inventory Template](templates/cryptographic-inventory.csv)
-- [Cryptographic Inventory Guide](docs/cryptographic-inventory-guide.md)
-- [PQC Readiness Questionnaire](assessment/pqc-readiness-questionnaire.md)
-- [PQC Risk Prioritization Matrix](assessment/pqc-risk-prioritization-matrix.md)
-- [PQC Migration Roadmap](roadmap/pqc-migration-roadmap.md)
-- [PQC Assessment Scoring Guide](tools/pqc-assessment-scoring-guide.md)
-- [PQC Executive Assessment Report Template](templates/pqc-executive-assessment-report.md)
+1. Agree the scope, sponsor and accountable owners.
+2. Identify critical services and information with long confidentiality requirements.
+3. Build an inventory of cryptographic use across applications, infrastructure, cloud services and suppliers.
+4. Validate inventory records with system owners and evidence.
+5. Assess exposure and migration complexity as separate considerations.
+6. Agree priorities, target-state options, suppliers and testing needs.
+7. Manage migration through approved change, operational acceptance and ongoing governance.
 
-## Intended Audience
+## Standards and reference material
 
-This toolkit is intended for CISOs, security architects, enterprise architects, technology risk professionals, cryptography teams, and organizations preparing for post-quantum migration.
+The toolkit references authoritative NIST publications, including:
 
-## Methodology
+- FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM).
+- FIPS 204, Module-Lattice-Based Digital Signature Standard (ML-DSA).
+- FIPS 205, Stateless Hash-Based Digital Signature Standard (SLH-DSA).
+- SP 800-227, Recommendations for Key-Encapsulation Mechanisms.
+- IR 8547, Transition to Post-Quantum Cryptography Standards. NIST published the final report on 27 October 2026.
+- CSWP 39upd1, Considerations for Achieving Crypto Agility: Strategies and Practices. NIST published the final update on 29 June 2026.
 
-The toolkit follows five stages:
+See the [standards reference](docs/standards-reference.md) and [primary references](REFERENCES.md) for links and review notes. Always check the issuing body for current status, errata and revisions before relying on a publication.
 
-1. **Discover:** Identify cryptographic assets and dependencies.
-2. **Assess:** Evaluate exposure, data sensitivity, business impact, and readiness.
-3. **Prioritize:** Determine which assets require attention first.
-4. **Plan:** Define migration options, ownership, testing, and milestones.
-5. **Govern:** Monitor progress and maintain accountability.
+## Scope and limitations
 
-## Reference Standards and Guidance
+PQC-Compass is a planning and assessment resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation or product is quantum-safe.
 
-The framework draws on authoritative publications and guidance, including:
+Assessment results depend on the scope, evidence and expertise applied. A partial inventory, external TLS check or general vendor statement cannot establish complete cryptographic exposure or readiness. Organisations should adapt the material to their own technology, risk appetite, legal obligations and sector requirements.
 
-- [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [NIST Computer Security Resource Center Publications](https://csrc.nist.gov/publications)
+Do not place private keys, credentials, secrets, personal data or confidential organisational information in public issues or contributions. Keep completed internal assessments in approved organisational repositories.
 
-The toolkit will be updated as relevant standards and guidance evolve. Organizations should assess applicability to their own technology environments and regulatory obligations.
+## Maintenance approach
 
-## Project Status
+The repository contains documents and templates only. It has no software packages, runtime components, agents, API integrations or backend services. Maintenance focuses on reviewing standards references, source links, methodology and template quality. See [MAINTENANCE.md](MAINTENANCE.md).
 
-The toolkit is under active development. Initial deliverables will focus on cryptographic inventory, readiness assessment, risk prioritization, and migration planning.
+## Contributing
 
-## Scope and Limitations
-
-This toolkit supports security assessment and migration planning. It is not a cryptographic implementation, certification, or assurance of security. Assessment results require validation against the organization's environment, applicable standards, and vendor guidance.
+Suggestions and peer review are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or submitting a change.
 
 ## Author
 
-**Santosh Pillai**  
-Cybersecurity Leadership | AI Security and Governance | Emerging Technology Risk
+**Santosh Pillai**
 
-Website: https://santoshpillai.com
+Website: https://santoshpillai.com  
+LinkedIn: https://www.linkedin.com/in/santhoshk1/
 
-LinkedIn: https://www.linkedin.com/in/santhoshk1
+## Licence
 
-Newsletter: [THE CISO EDGE](https://www.linkedin.com/newsletters/the-ciso-edge-7368566356662841344/)
+Unless otherwise stated, the documentation and templates are available under the Creative Commons Attribution 4.0 International licence. See [LICENSE.md](LICENSE.md). Third-party standards and publications remain subject to their own terms.
+
+**Last reviewed:** 27 November 2026
