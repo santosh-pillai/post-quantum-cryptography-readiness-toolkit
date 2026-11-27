@@ -51,7 +51,8 @@ These are source references, not a legal applicability determination. Organisati
 ## Other technical resources
 
 - [IETF RFC Editor](https://www.rfc-editor.org/)
-- [ETSI Quantum Safe Cryptography](https://www.etsi.org/technologies/quantum-safe-cryptography)
+- [ETSI TC CYBER, Quantum-Safe Cryptography activities and standards](https://www.etsi.org/technical-groups/cyber/?id=2325). This page identifies ETSI's current quantum-safe cryptography work and links to published deliverables.
+- [ETSI TR 104 016, A Repeatable Framework for Quantum-Safe Migrations](https://www.etsi.org/deliver/etsi_tr/104000_104099/104016/01.01.01_60/tr_104016v010101p.pdf), version 1.1.1, October 2024.
 - [Open Quantum Safe](https://openquantumsafe.org/)
 
 Open-source research projects can be useful for technical learning. Their inclusion does not establish production suitability or assurance.
