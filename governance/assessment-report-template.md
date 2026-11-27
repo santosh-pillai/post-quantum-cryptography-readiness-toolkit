@@ -52,13 +52,17 @@ For each finding, record:
 
 Summarise the number of services and assets reviewed, the discovery methods used, major gaps, unknowns and exclusions. Explain why the coverage is considered sufficient or incomplete for the stated scope.
 
+Where a component-level Cryptographic Bill of Materials (CBOM) is used, state its format, sources, coverage and limitations. Do not describe a simplified worksheet as a standards-conformant machine-readable BOM unless it has been validated against the relevant specification.
+
+Where digital asset services are in scope, include the networks, wallet and custody dependencies assessed, and identify any protocol or ecosystem dependencies outside the organisation's direct control.
+
 ## 6. Supplier dependencies
 
 Summarise critical suppliers assessed, product-specific evidence received, unsupported use cases, roadmap dependencies and required follow-up.
 
 ## 7. Risk and migration complexity
 
-Present cryptographic risk and migration complexity separately. Explain the factors and evidence that influenced each conclusion.
+Present cryptographic risk and migration complexity separately. Explain the factors and evidence that influenced each conclusion. Where relevant, distinguish long-term confidentiality exposure from signature, identity and trust exposure.
 
 ## 8. Recommended actions
 
@@ -86,3 +90,7 @@ Present cryptographic risk and migration complexity separately. Explain the fact
 ## Important notice
 
 This report records an assessment based on the scope and evidence available at the time. It is not a certification, compliance attestation or guarantee that the organisation or any system is quantum-safe.
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/

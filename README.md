@@ -17,11 +17,12 @@ CISOs, security leaders, enterprise architects, solution architects, PKI and cry
 |---|---|
 | Understand the quantum threat and PQC | [PQC overview](fundamentals/pqc-overview.md) |
 | Find the relevant standards and guidance | [Standards and guidance](fundamentals/standards-and-guidance.md) |
+| Find the primary source library | [Primary references](REFERENCES.md) |
 | Assess organisational readiness | [Enterprise readiness assessment](assessment/enterprise-readiness-assessment.md) |
 | Interpret the results | [Scoring and interpretation](assessment/scoring-and-interpretation.md) |
 | Prioritise exposure | [Risk prioritisation](assessment/risk-prioritisation.md) |
 | Build a cryptographic inventory | [Inventory guide](inventory/cryptographic-inventory-guide.md) and [inventory template](inventory/cryptographic-inventory.csv) |
-| Record cryptographic components and dependencies | [CBOM guidance](inventory/cryptographic-inventory-guide.md#cryptographic-bill-of-materials-cbom) and [CBOM template](inventory/cryptographic-bom-template.csv) |
+| Record cryptographic components and dependencies | [CBOM guidance](inventory/cryptographic-inventory-guide.md#6-cryptographic-bill-of-materials-cbom) and [CBOM template](inventory/cryptographic-bom-template.csv) |
 | Assess a supplier | [Vendor questionnaire](vendors/vendor-assessment-questionnaire.md) and [evidence checklist](vendors/vendor-evidence-checklist.md) |
 | Review architecture | [Enterprise architecture](architecture/enterprise-pqc-architecture.md) |
 | Understand cryptographic agility | [Cryptographic agility](architecture/cryptographic-agility.md) |
@@ -77,7 +78,7 @@ PQC Compass is an independent assessment and planning resource. It is not a cryp
 
 The quality of an assessment depends on its scope, evidence and the experience of the people conducting it. A perimeter TLS check, partial inventory or general supplier statement cannot establish complete cryptographic exposure or readiness.
 
-The CBOM template is a lightweight documentation aid. It is not a claim of conformance with a particular CBOM exchange specification or automated discovery tool.
+The CBOM template is a lightweight documentation aid. It is not a CycloneDX BOM or a claim of conformance with ECMA-424. Organisations requiring machine-readable exchange should consult the relevant specification.
 
 Jurisdictional material is provided for awareness and initial scoping. Organisations should confirm applicability with their legal, compliance and regulatory teams and consult the current source publications.
 

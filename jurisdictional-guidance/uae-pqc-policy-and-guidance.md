@@ -10,7 +10,7 @@ Organisations should determine applicability based on their legal status, govern
 
 The UAE announced approval of its National Encryption Policy and issuance of its executive regulation on 27 November 2025. The announcement called on government entities to develop clear, formally approved transition plans from traditional encryption methods to post-quantum cryptography.
 
-The official UAE Government policy portal describes requirements addressing encryption of data at rest and in transit, key management, PQC implementation and ongoing performance monitoring. The portal identifies the policy as a Cyber Security Council initiative and notes its relevance to organisations and individuals in the UAE dealing with critical and personal data.
+The official UAE Government policy portal describes requirements addressing encryption of data at rest and in transit, key management, PQC implementation and ongoing performance monitoring. The portal describes the policy as a Cyber Security Council initiative and notes its relevance to organisations and individuals in the UAE dealing with critical and personal data. The portal page showed an update date of 2 July 2026 when checked.
 
 Organisations should obtain and review the policy and its executive regulation, establish whether they fall within its scope, and identify any implementing direction issued to their entity or sector. Do not assume that the announcement alone establishes identical obligations for every private-sector organisation.
 
@@ -18,7 +18,7 @@ Organisations should obtain and review the policy and its executive regulation, 
 
 On 22 May 2026, the Abu Dhabi Media Office reported that the UAE Cyber Security Council had partnered with QuantumGate on a national Crypto Discovery Tool. The announcement describes its purpose as supporting cryptographic discovery, inventory management and continuous monitoring across critical national infrastructure.
 
-The initiative is relevant to the wider national post-quantum migration effort. It demonstrates the importance placed on cryptographic visibility and evidence-based planning.
+The initiative is part of the wider national post-quantum migration effort and is intended to provide cryptographic visibility across critical public and private sector entities. It demonstrates the importance placed on cryptographic discovery and evidence-based planning.
 
 This announcement should not be interpreted as a universal requirement for every organisation to procure or deploy that particular product. Organisations should follow official direction applicable to their entity and assess discovery methods against their own architecture, risk and assurance requirements.
 
@@ -26,9 +26,11 @@ This announcement should not be interpreted as a universal requirement for every
 
 On 6 May 2025, the Dubai Electronic Security Center (DESC) announced the introduction of a Post-Quantum Cryptography Guideline as part of initiatives launched at GISEC Global 2025. DESC described the guideline as supporting the readiness of Dubai's digital infrastructure against emerging quantum-related threats.
 
-The applicability of DESC requirements should be assessed in the context of the Dubai Electronic Security Centre Law No. 15 of 2024 and any relevant DESC regulations, standards, guidelines or directions. The law identifies obligations for Government Entities and Critical Non-government Entities in relation to DESC electronic security requirements. Organisations should confirm whether they fall within the defined categories and which requirements apply to them.
+The applicability of DESC requirements should be assessed in the context of the Dubai Electronic Security Centre Law No. 15 of 2024 and any relevant DESC regulations, standards, guidelines or directions.
 
-Do not infer that every business operating in Dubai is automatically subject to the same obligations.
+The law defines a Critical Non-government Entity as a non-government entity classified by DESC as critical under the classification system adopted by the Board of Directors. Article 14 places direct obligations on Government Entities and Critical Non-government Entities to comply with DESC electronic security requirements. Article 15 separately addresses the responsibilities of government entities overseeing other non-government entities, including establishing controls for approval by DESC and verifying compliance.
+
+Operating in Dubai does not, by itself, establish that a non-government entity has been classified as critical under Article 14. Organisations should confirm their designation and the specific requirements that apply. This is an applicability point for legal and compliance review, not a legal interpretation.
 
 ## Practical actions for organisations
 
@@ -71,7 +73,7 @@ An unknown or unconfirmed status should remain visible until the organisation ob
 1. [UAE National Encryption Policy, Official UAE Government Portal](https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Encryption-Policy)
 2. [UAE announces approval of National Encryption Policy and issuance of executive regulation, Emirates News Agency, 27 November 2025](https://www.wam.ae/en/article/15w563h-uae-announces-approval-national-encryption-policy)
 3. [UAE Cyber Security Council partners with QuantumGate to launch Crypto Discovery Tool, Abu Dhabi Media Office, 22 May 2026](https://www.mediaoffice.abudhabi/en/security/uae-cybersecurity-council-partners-with-quantumgate-to-launch-crypto-discovery-tool/)
-4. [Dubai Electronic Security Center launches new initiatives at GISEC Global 2025, 6 May 2025](https://www.desc.gov.ae/dubai-electronic-security-center-launches-new-innovative-projects-at-gisec-global-2025/)
+4. [Dubai Electronic Security Center launches new initiatives at GISEC Global 2025, 6 May 2025](https://www.desc.gov.ae/news-post/dubai-electronic-security-center-launches-new-innovative-projects-at-gisec-global-2025/)
 5. [Dubai Law No. 15 of 2024 concerning the Dubai Electronic Security Centre](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2815%29%20of%202024%20Concerning%20the%20Dubai%20Electronic%20Security%20Centre.html)
 
 **Last checked:** 2026-11-27

@@ -98,6 +98,11 @@ Are missing or uncertain details recorded as gaps with accountable owners and fo
 
 Evidence: Findings or action register.
 
+**3.7 Component-level inventory**  
+Where a more detailed view is needed, does the organisation record cryptographic libraries, modules, firmware, services and software dependencies in a structured component-level inventory or CBOM?
+
+Evidence: CBOM or equivalent component register, dependency records and documented scope. A specific exchange format is not required by this question.
+
 ## 4. Risk assessment and prioritisation
 
 **4.1 Risk criteria**  

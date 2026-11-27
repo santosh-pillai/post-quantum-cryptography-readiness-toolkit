@@ -10,11 +10,11 @@ Maintenance is focused on the accuracy of the written guidance, standards refere
 
 | Area | Planned review | Earlier review trigger |
 |---|---|---|
-| NIST and other standards references | Quarterly | New publication, erratum, revision or withdrawal |
+| NIST and other standards references | Quarterly | New publication, erratum, revision, withdrawal or status change in standardisation work |
 | UAE national and emirate-level references | Quarterly | New policy, regulation, guideline or official implementation notice |
 | PQC fundamentals | Annually | Material change in authoritative guidance |
 | Assessment questions and scoring | Annually | Feedback showing that the method is unclear or misleading |
-| Inventory and CBOM templates | Annually | Changes in evidence needs or relevant CBOM practices |
+| Inventory and CBOM templates | Annually | Changes in evidence needs or relevant BOM specifications |
 | Supplier templates | Annually | A recurring evidence requirement changes |
 | Architecture and migration guidance | Annually | A relevant protocol profile or implementation guide changes |
 | Digital assets module | Annually | Material change to relevant blockchain protocols, standards or custody practices |
@@ -36,7 +36,8 @@ These are planned review intervals. They do not imply continuous monitoring of e
 ## Editorial and technical standards
 
 - Prefer primary standards, government and regulator publications.
-- Distinguish final publications from drafts and proposals.
+- Distinguish final publications from drafts, candidates and proposed standards.
+- Check errata notices on the relevant NIST publication pages.
 - Avoid unqualified product support claims.
 - Do not state universal migration deadlines without a directly applicable source.
 - Explain the limitations of assessment scores and inventory coverage.
@@ -44,6 +45,7 @@ These are planned review intervals. They do not imply continuous monitoring of e
 - Keep examples fictional and free of confidential information.
 - Do not publish custom algorithms or cryptographic protocol designs.
 - Do not imply that HSM, MultiSig or MPC arrangements are automatically resistant to quantum attacks.
+- Do not describe a simplified CBOM worksheet as a conformant CycloneDX BOM.
 
 ## Review record
 

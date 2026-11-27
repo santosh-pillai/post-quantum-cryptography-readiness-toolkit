@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.1.1 - 2026-11-27
+
+Completed a quality review of the repository's technical references, assessment method, jurisdictional material and internal navigation.
+
+### Changes
+- Fixed the README link to the numbered CBOM section.
+- Added primary references for ECMA-424 and the CycloneDX Cryptography Registry, and clarified that the supplied CSV is not a conformant CycloneDX BOM.
+- Updated NIST guidance to include the FIPS 204 errata planning note and current standardisation work for FIPS 206, HQC and additional signature candidates.
+- Clarified how Unknown assessment responses affect scoring and added an assessment coverage measure.
+- Added a CBOM-related question to the enterprise readiness assessment.
+- Corrected the DESC PQC Guideline source URL and clarified the distinction between Critical Non-government Entities and other non-government entities under Dubai Law No. 15 of 2024.
+- Replaced a redirected ETSI topic page with its current TC CYBER quantum-safe cryptography page and a direct migration framework report.
+- Added or completed author attribution in supporting documents.
+- Expanded the assessment report and board briefing templates to reflect the updated assessment approach.
+- Reviewed every external HTTP/HTTPS URL found across the repository's tracked documents (28 unique URLs). Replaced the ETSI topic link that redirected away from PQC-specific content. Some destinations limited automated retrieval and could not be conclusively verified by the available checker.
+
 ## 2.1.0 - 2026-11-27
 
 Expanded PQC Compass with additional enterprise and industry-specific material.

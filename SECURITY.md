@@ -19,3 +19,7 @@ Do not include private keys, credentials, secrets, personal information, custome
 - Validate technical recommendations against current standards and product documentation.
 
 The material is provided for general information and planning. It is not a certification, compliance attestation or guarantee of security.
+
+**Project maintainer:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
