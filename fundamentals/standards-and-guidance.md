@@ -59,7 +59,8 @@ NIST IR 8547 is NIST's transition approach. Its relevance to a particular organi
 - [NIST cryptographic standards and guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [IETF RFC Editor](https://www.rfc-editor.org/)
-- [ETSI Quantum Safe Cryptography](https://www.etsi.org/technologies/quantum-safe-cryptography)
+- [ETSI TC CYBER, Quantum-Safe Cryptography activities and standards](https://www.etsi.org/technical-groups/cyber/?id=2325)
+- [ETSI TR 104 016, A Repeatable Framework for Quantum-Safe Migrations](https://www.etsi.org/deliver/etsi_tr/104000_104099/104016/01.01.01_60/tr_104016v010101p.pdf)
 - [Open Quantum Safe](https://openquantumsafe.org/)
 
 Open-source research projects can support learning and experimentation. Their inclusion does not establish production suitability or assurance.
