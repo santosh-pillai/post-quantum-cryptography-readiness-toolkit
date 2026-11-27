@@ -27,15 +27,17 @@ Migration also takes time. Cryptographic functions are built into applications, 
 
 This is a starting point, not a complete risk assessment. The actual use, parameters, implementation, protocol and data being protected all matter.
 
+The transition to PQC primarily concerns public-key mechanisms that are vulnerable to quantum attacks. Symmetric encryption and hash functions have different quantum risk profiles. Organisations should assess key lengths, hash output sizes and the purpose of each function against current standards and guidance. This does not mean that all AES or hash use must be replaced in the same way as vulnerable public-key algorithms.
+
 ## NIST's first three PQC standards
 
-NIST has published three initial standards:
+NIST published three initial PQC standards on 2024-08-13:
 
 - **ML-KEM, FIPS 203:** a key-encapsulation mechanism used to establish shared secret material. It is not a bulk data encryption algorithm.
 - **ML-DSA, FIPS 204:** a digital-signature standard.
 - **SLH-DSA, FIPS 205:** a stateless hash-based digital-signature standard.
 
-NIST has also published guidance on key-encapsulation mechanisms, cryptographic agility and transition planning. Refer to the [standards and guidance register](standards-and-guidance.md).
+NIST continues to evaluate and standardise additional algorithms. Falcon was selected for FIPS 206, which remains in development, and HQC was selected for standardisation as an additional key-encapsulation mechanism. These are not final standards. Refer to the [standards and guidance register](standards-and-guidance.md) and [primary references](../REFERENCES.md) for current status.
 
 ## Where cryptography is used
 
@@ -75,5 +77,10 @@ Do not assume that every cryptographic mechanism needs to be replaced in the sam
 ## Further reading
 
 - [NIST Post-Quantum Cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [NIST PQC standardisation process](https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization)
 - [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)
 - [NIST migration FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
