@@ -15,17 +15,23 @@ This guide explains how to summarise responses to the Enterprise PQC Readiness A
 | N/A | Not applicable | Excluded with a documented rationale |
 | Unknown | Not confirmed | The organisation cannot provide sufficient information |
 
-An Unknown response should remain visible in reporting. Do not convert it to zero without explanation, and do not treat it as evidence of readiness.
+An Unknown response should remain visible in reporting. Do not convert it to zero, and do not treat it as evidence of readiness.
 
 ## Calculating an indicative score
 
-For questions scored from 0 to 3:
+Calculate the indicative score using only questions that have been rated from 0 to 3:
 
-**Indicative score = points achieved / maximum applicable points x 100**
+**Indicative score = points achieved / maximum points for rated questions x 100**
 
-The maximum applicable points equal the number of scored questions multiplied by three. Exclude approved N/A questions from both the achieved points and the maximum possible points.
+The maximum points for rated questions equal the number of questions assigned a score from 0 to 3, multiplied by three.
 
-Do not calculate a score when there are no applicable scored questions. Show the number of Unknown responses separately.
+Exclude approved N/A questions from the calculation. Exclude Unknown questions from the score calculation as well, but keep them visible as unanswered information gaps. Do not assign a score where there are no rated questions.
+
+Because Unknown responses are excluded from the score, a score on its own can overstate readiness when evidence coverage is incomplete. Report assessment coverage alongside the score:
+
+**Assessment coverage = questions rated from 0 to 3 / all questions excluding approved N/A x 100**
+
+Show the number of Unknown responses and the coverage percentage next to the score. Where Unknown responses remain, describe the score as provisional. The organisation should define an appropriate minimum coverage threshold before assigning an overall maturity label; this toolkit does not prescribe a universal threshold.
 
 ## Suggested interpretation bands
 
@@ -37,6 +43,8 @@ These bands are suggested for this toolkit only. They are not NIST-defined level
 | 25 to 49% | Developing | Improve inventory, evidence and risk assessment |
 | 50 to 74% | Progressing | Validate coverage, resolve supplier dependencies and plan migration |
 | 75 to 100% | More established | Test migration assumptions and maintain governance |
+
+Do not assign a maturity label from the score alone when assessment coverage is low or material Unknown responses remain. Report the score, coverage, evidence confidence and important gaps together.
 
 ## Review results by domain
 
@@ -71,7 +79,7 @@ The report should include:
 - Assessment scope and exclusions.
 - Number of questions answered and not answered.
 - Number and percentage of Unknown responses.
-- Score by domain.
+- Assessment coverage and score by domain.
 - Evidence confidence and material limitations.
 - High-priority findings.
 - Decisions and resources required.
