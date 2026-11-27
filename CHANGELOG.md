@@ -14,7 +14,7 @@ Completed a quality review of the repository's technical references, assessment 
 - Replaced a redirected ETSI topic page with its current TC CYBER quantum-safe cryptography page and a direct migration framework report.
 - Added or completed author attribution in supporting documents.
 - Expanded the assessment report and board briefing templates to reflect the updated assessment approach.
-- Performed an external URL audit across all repository files. Results and access limitations were recorded during the 2026-11-27 review.
+- Reviewed every external HTTP/HTTPS URL found across the repository's tracked documents (28 unique URLs). Replaced the ETSI topic link that redirected away from PQC-specific content. Some destinations limited automated retrieval and could not be conclusively verified by the available checker.
 
 ## 2.1.0 - 2026-11-27
 
