@@ -23,6 +23,19 @@ ML-DSA and SLH-DSA are signature standards. They are not interchangeable with a 
 
 Algorithm selection depends on the use case, applicable protocol profile, product support, implementation assurance, key management, performance and interoperability. A standards mapping alone does not establish that a product is suitable.
 
+## NIST transition planning milestones
+
+NIST IR 8547 describes NIST's transition approach for quantum-vulnerable public-key cryptography under NIST standards and guidelines. Its schedule includes the following milestones:
+
+| Milestone | Timing in NIST IR 8547 |
+|---|---|
+| Deprecation of quantum-vulnerable public-key algorithms under NIST standards and guidelines | After 2030 |
+| Disallowance of those algorithms under NIST standards and guidelines | After 2035 |
+
+The report also describes earlier transition dates for specific US federal systems. High-value assets and high-impact systems covered by the relevant federal directives are to transition to post-quantum key establishment by 31 December 2030 and digital signatures by 31 December 2031.
+
+These federal milestones are not universal legal deadlines for private-sector organisations or entities in other jurisdictions. Applicability depends on the relevant law, policy, regulator, contract and organisational designation. Use the dates as a planning reference only where they are not directly binding.
+
 ## Important publication notes
 
 The NIST FIPS 203 page includes a planning note dated 2025-11-17 about an issue identified for a future update or revision. Review the errata material linked from the publication page before making implementation decisions.
@@ -46,3 +59,9 @@ Open-source research projects can support learning and experimentation. Their in
 For each reference, record the publication identifier, issuing body, status, publication date, date checked, relevant section, impacted service, applicability decision, owner and next review date.
 
 Distinguish final standards from drafts and proposals. Do not copy a deadline or migration requirement into policy without confirming its scope and applicability.
+
+**Last checked:** 2026-11-27
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/

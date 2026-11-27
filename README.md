@@ -1,7 +1,7 @@
 # PQC Compass
 ## Enterprise Post-Quantum Cryptography Readiness and Migration
 
-PQC Compass is a practical reference for organisations preparing for the transition to post-quantum cryptography. It brings assessment guidance, inventory templates, supplier questions, architecture considerations and migration planning into one place.
+PQC Compass is a practical reference for organisations preparing for the transition to post-quantum cryptography. It brings assessment guidance, cryptographic inventory resources, supplier questions, architecture considerations and migration planning into one place.
 
 The material is written for security and technology teams that need to understand where cryptography is used, what needs attention and how to plan a controlled transition.
 
@@ -20,12 +20,15 @@ CISOs, security leaders, enterprise architects, solution architects, PKI and cry
 | Assess organisational readiness | [Enterprise readiness assessment](assessment/enterprise-readiness-assessment.md) |
 | Interpret the results | [Scoring and interpretation](assessment/scoring-and-interpretation.md) |
 | Prioritise exposure | [Risk prioritisation](assessment/risk-prioritisation.md) |
-| Build an inventory | [Inventory guide](inventory/cryptographic-inventory-guide.md) and [inventory template](inventory/cryptographic-inventory.csv) |
+| Build a cryptographic inventory | [Inventory guide](inventory/cryptographic-inventory-guide.md) and [inventory template](inventory/cryptographic-inventory.csv) |
+| Record cryptographic components and dependencies | [CBOM guidance](inventory/cryptographic-inventory-guide.md#cryptographic-bill-of-materials-cbom) and [CBOM template](inventory/cryptographic-bom-template.csv) |
 | Assess a supplier | [Vendor questionnaire](vendors/vendor-assessment-questionnaire.md) and [evidence checklist](vendors/vendor-evidence-checklist.md) |
 | Review architecture | [Enterprise architecture](architecture/enterprise-pqc-architecture.md) |
 | Understand cryptographic agility | [Cryptographic agility](architecture/cryptographic-agility.md) |
 | Plan the transition | [Migration roadmap](migration/enterprise-migration-roadmap.md) |
 | Prepare an executive update | [CISO guidance](governance/ciso-guidance.md) and [board briefing](governance/board-briefing-template.md) |
+| Understand UAE policy and guidance | [UAE PQC policy and guidance](jurisdictional-guidance/uae-pqc-policy-and-guidance.md) |
+| Assess blockchain and digital asset environments | [Digital assets module](industry-modules/digital-assets/README.md) |
 
 ## Repository contents
 
@@ -36,7 +39,7 @@ A clear explanation of post-quantum cryptography, the main quantum-related risks
 A structured questionnaire, scoring approach and risk prioritisation method. The assessment is intended to support decisions, not produce a certification.
 
 ### Inventory
-Practical guidance and spreadsheets for recording cryptographic use, business context, ownership, evidence and long-lived sensitive information.
+Practical guidance and templates for recording cryptographic use, business context, ownership, evidence, long-lived sensitive information and component dependencies. The CBOM material extends the main inventory with structured records of cryptographic components and their relationships.
 
 ### Supplier assessment
 Questions and evidence requirements for assessing the PQC readiness of cloud providers, SaaS suppliers, software vendors and other critical third parties.
@@ -50,22 +53,33 @@ A phased approach from governance and discovery through risk assessment, design,
 ### Governance
 Guidance for CISOs, executive reporting and management decisions.
 
+### Jurisdictional guidance
+A reference to UAE national and Dubai-level PQC developments. It is a starting point for applicability analysis, not a legal interpretation or a statement that every requirement applies to every organisation.
+
+### Industry modules
+The digital assets module extends the enterprise method to wallets, custody, transaction signing, blockchain protocols, smart contracts and related dependencies.
+
 ## Recommended way to use the material
 
 1. Agree the scope, sponsor and accountable owners.
 2. Identify critical services and information that must remain confidential for a long period.
 3. Record where cryptography is used across applications, infrastructure, cloud services and suppliers.
 4. Validate the inventory with system owners and supporting evidence.
-5. Assess cryptographic exposure and migration complexity separately.
-6. Agree priorities, target-state options and supplier actions.
-7. Test proposed changes before production migration.
-8. Track decisions, exceptions, residual risk and progress through normal governance.
+5. Record component-level dependencies where a more detailed CBOM view is useful.
+6. Assess confidentiality exposure, signature and trust exposure, and migration complexity separately.
+7. Agree priorities, target-state options and supplier actions.
+8. Test proposed changes before production migration.
+9. Track decisions, exceptions, residual risk and progress through normal governance.
 
 ## Scope and limitations
 
 PQC Compass is an independent assessment and planning resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation, service or product is quantum-safe.
 
 The quality of an assessment depends on its scope, evidence and the experience of the people conducting it. A perimeter TLS check, partial inventory or general supplier statement cannot establish complete cryptographic exposure or readiness.
+
+The CBOM template is a lightweight documentation aid. It is not a claim of conformance with a particular CBOM exchange specification or automated discovery tool.
+
+Jurisdictional material is provided for awareness and initial scoping. Organisations should confirm applicability with their legal, compliance and regulatory teams and consult the current source publications.
 
 Organisations should adapt the material to their technology, risk appetite, legal obligations, sector requirements and supplier arrangements. Always validate technical decisions against current standards and product documentation.
 
