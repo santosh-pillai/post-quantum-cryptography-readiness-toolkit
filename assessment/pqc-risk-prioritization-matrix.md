@@ -33,7 +33,7 @@ These factors support structured judgment. They should not be treated as a valid
 
 | Asset ID | Business Criticality | Confidentiality Requirements | Cryptographic Exposure | Evidence and Rationale | Required Follow-up |
 |---|---|---|---|---|---|
-| [Asset ID] | [1–4] | [1–4] | [1–4] | [Evidence] | [Action] |
+| [Asset ID] | [1-4] | [1-4] | [1-4] | [Evidence] | [Action] |
 
 Do not calculate a combined numerical risk score unless the organization has defined, justified, and validated an appropriate methodology. Assess the factors together using professional judgment and the organization's established risk criteria.
 
@@ -100,3 +100,7 @@ This matrix is a practical screening aid. Its factors and priority categories ar
 The assessment does not predict quantum computing timelines, establish compliance, or replace detailed cryptographic discovery, technical validation, or formal enterprise risk assessment.
 
 Organizations should align decisions with applicable regulatory obligations, current standards, and guidance from recognized bodies, including NIST.
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
