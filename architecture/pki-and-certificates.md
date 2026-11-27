@@ -1,27 +1,27 @@
-# PKI and Certificate Transition Considerations
+# PKI and Certificate Transition
 
 ## Purpose
 
-A public key infrastructure transition involves more than choosing a new signature algorithm. It can affect certificate authorities, certificate profiles, trust anchors, issuance, validation, revocation, renewal, hardware, protocols, identity and long-lived signed records.
+A public key infrastructure (PKI) transition involves more than choosing a new signature algorithm. It can affect certificate authorities, certificate profiles, trust anchors, issuance, validation, revocation, renewal, hardware, protocols, identity and long-lived signed records.
 
 This guide is a planning checklist. It is not a PKI design or replacement for relevant X.509, protocol and product specifications.
 
-## Map the trust ecosystem
+## Map the trust environment
 
 Identify:
 - Root and intermediate certificate authorities.
 - Public and private PKI hierarchies.
-- Certificate profiles and certificate purposes.
+- Certificate profiles and purposes.
 - TLS server and client certificates.
 - Device, workload and machine identity certificates.
 - Authentication and signing certificates.
 - Code signing, firmware, document and transaction signing.
 - Trust stores in operating systems, browsers, applications and embedded devices.
-- Certificate enrolment, renewal and automation services.
-- HSM, key ceremonies, backup and recovery processes.
+- Certificate enrolment and renewal services.
+- HSM, key ceremony, backup and recovery processes.
 - Revocation services and archival validation.
 
-Record the owner of each CA and trust store, the systems that rely on it and the method used to distribute trust changes.
+Record who owns each certificate authority and trust store, which systems rely on it and how trust changes are distributed.
 
 ## Distinguish the use cases
 
@@ -36,16 +36,16 @@ Record the owner of each CA and trust store, the systems that rely on it and the
 
 ## Operational considerations
 
-Evaluate public key, signature and certificate sizes; certificate chain and handshake limits; issuance and validation performance; HSM and hardware support; embedded device constraints; browser and operating system compatibility; logging and audit integration; and archival validation.
+Evaluate public key, signature and certificate sizes, certificate chain and handshake limits, issuance and validation performance, HSM and hardware support, embedded device constraints, browser and operating system compatibility, logging and audit integration, and archival validation.
 
-Test these impacts in the actual environment. Do not assume size or performance impacts are harmless or prohibitive without representative evidence.
+Test these impacts in the actual environment. Do not assume the size or performance impact is acceptable without representative evidence.
 
 ## Migration sequence
 
 1. Document PKI hierarchies and certificate use cases.
 2. Identify critical relying parties and long-lived signed information.
 3. Confirm product-specific support and applicable standards profiles.
-4. Review CA, HSM, KMS and trust-store dependencies.
+4. Review certificate authority, HSM, KMS and trust-store dependencies.
 5. Design a controlled pilot with representative clients.
 6. Test issuance, validation, chain building, revocation, renewal and recovery.
 7. Define staged trust distribution and partner communication.

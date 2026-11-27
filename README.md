@@ -1,89 +1,79 @@
-# PQC-Compass: Post-Quantum Readiness Toolkit
+# PQC Compass
+## Enterprise Post-Quantum Cryptography Readiness and Migration
 
-PQC-Compass is an independent, practical resource for organisations preparing for the transition to post-quantum cryptography. It brings together assessment guidance, working templates, migration planning material and architecture references for security and technology teams.
+PQC Compass is a practical reference for organisations preparing for the transition to post-quantum cryptography. It brings assessment guidance, inventory templates, supplier questions, architecture considerations and migration planning into one place.
 
-The project is deliberately documentation-based. It does not require organisations to install software, run agents, deploy a service or maintain external software dependencies.
+The material is written for security and technology teams that need to understand where cryptography is used, what needs attention and how to plan a controlled transition.
 
-## Who this is for
+The repository contains documents and templates only. There is no software to install, no agent to deploy, no service to operate and no package dependency to maintain.
 
-The toolkit is intended for CISOs, security leaders, enterprise and solution architects, cryptography and PKI teams, application and infrastructure owners, technology risk professionals, procurement teams and internal audit.
+## Who may find this useful
 
-## Start with the area you need
+CISOs, security leaders, enterprise architects, solution architects, PKI and cryptography specialists, application and infrastructure teams, technology risk professionals, procurement teams and internal auditors.
 
-| Need | Resource |
+## Start here
+
+| You need to | Start with |
 |---|---|
-| Understand the threat | [PQC fundamentals](docs/pqc-fundamentals.md) |
-| Review current standards | [Standards reference](docs/standards-reference.md) |
-| Assess organisational readiness | [Readiness questionnaire](assessment/pqc-readiness-questionnaire.md) |
-| Understand the scoring approach | [Assessment scoring guide](tools/pqc-assessment-scoring-guide.md) |
-| Build a cryptographic inventory | [Inventory guide](docs/cryptographic-inventory-guide.md) and [inventory CSV](templates/cryptographic-inventory.csv) |
-| Prioritise exposure | [Risk prioritisation matrix](assessment/pqc-risk-prioritization-matrix.md) |
-| Assess a supplier | [Vendor questionnaire](assessment/vendor-questionnaire.md) and [evidence checklist](assessment/vendor-evidence-checklist.md) |
-| Plan migration | [Migration roadmap](roadmap/pqc-migration-roadmap.md) and [migration playbook](roadmap/migration-playbook.md) |
-| Review architecture | [Enterprise reference architecture](architecture/enterprise-reference-architecture.md) |
-| Brief senior management | [CISO handbook](ciso/ciso-handbook.md) and [board briefing template](ciso/board-briefing-template.md) |
+| Understand the quantum threat and PQC | [PQC overview](fundamentals/pqc-overview.md) |
+| Find the relevant standards and guidance | [Standards and guidance](fundamentals/standards-and-guidance.md) |
+| Assess organisational readiness | [Enterprise readiness assessment](assessment/enterprise-readiness-assessment.md) |
+| Interpret the results | [Scoring and interpretation](assessment/scoring-and-interpretation.md) |
+| Prioritise exposure | [Risk prioritisation](assessment/risk-prioritisation.md) |
+| Build an inventory | [Inventory guide](inventory/cryptographic-inventory-guide.md) and [inventory template](inventory/cryptographic-inventory.csv) |
+| Assess a supplier | [Vendor questionnaire](vendors/vendor-assessment-questionnaire.md) and [evidence checklist](vendors/vendor-evidence-checklist.md) |
+| Review architecture | [Enterprise architecture](architecture/enterprise-pqc-architecture.md) |
+| Understand cryptographic agility | [Cryptographic agility](architecture/cryptographic-agility.md) |
+| Plan the transition | [Migration roadmap](migration/enterprise-migration-roadmap.md) |
+| Prepare an executive update | [CISO guidance](governance/ciso-guidance.md) and [board briefing](governance/board-briefing-template.md) |
 
-## What the repository contains
+## Repository contents
 
-### Assessment and discovery
-- Cryptographic inventory guidance and template.
-- Organisational readiness questionnaire and scoring guide.
-- Risk prioritisation methodology.
-- Architecture discovery checklist.
-- Vendor readiness questionnaire and evidence checklist.
+### Fundamentals
+A clear explanation of post-quantum cryptography, the main quantum-related risks and the standards that organisations should understand.
 
-### Migration and architecture
-- Phased enterprise migration roadmap.
-- Migration planning playbook.
-- Enterprise reference architecture.
-- Guidance for cloud and hybrid environments.
-- PKI and certificate transition considerations.
-- Cryptographic agility guidance.
+### Assessment
+A structured questionnaire, scoring approach and risk prioritisation method. The assessment is intended to support decisions, not produce a certification.
 
-### Governance and executive resources
-- CISO handbook.
-- Board briefing template.
-- Executive assessment report template.
-- Vendor assessment, data asset, action plan and decision log templates.
+### Inventory
+Practical guidance and spreadsheets for recording cryptographic use, business context, ownership, evidence and long-lived sensitive information.
 
-## A suggested way to use the toolkit
+### Supplier assessment
+Questions and evidence requirements for assessing the PQC readiness of cloud providers, SaaS suppliers, software vendors and other critical third parties.
+
+### Architecture
+Reference material for enterprise environments, cryptographic agility, PKI, certificates, cloud and hybrid infrastructure.
+
+### Migration
+A phased approach from governance and discovery through risk assessment, design, testing, migration and ongoing oversight.
+
+### Governance
+Guidance for CISOs, executive reporting and management decisions.
+
+## Recommended way to use the material
 
 1. Agree the scope, sponsor and accountable owners.
-2. Identify critical services and information with long confidentiality requirements.
-3. Build an inventory of cryptographic use across applications, infrastructure, cloud services and suppliers.
-4. Validate inventory records with system owners and evidence.
-5. Assess exposure and migration complexity as separate considerations.
-6. Agree priorities, target-state options, suppliers and testing needs.
-7. Manage migration through approved change, operational acceptance and ongoing governance.
-
-## Standards and reference material
-
-The toolkit references authoritative NIST publications, including:
-
-- FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM).
-- FIPS 204, Module-Lattice-Based Digital Signature Standard (ML-DSA).
-- FIPS 205, Stateless Hash-Based Digital Signature Standard (SLH-DSA).
-- SP 800-227, Recommendations for Key-Encapsulation Mechanisms.
-- IR 8547, Transition to Post-Quantum Cryptography Standards. NIST published the final report on 27 October 2026.
-- CSWP 39upd1, Considerations for Achieving Crypto Agility: Strategies and Practices. NIST published the final update on 29 June 2026.
-
-See the [standards reference](docs/standards-reference.md) and [primary references](REFERENCES.md) for links and review notes. Always check the issuing body for current status, errata and revisions before relying on a publication.
+2. Identify critical services and information that must remain confidential for a long period.
+3. Record where cryptography is used across applications, infrastructure, cloud services and suppliers.
+4. Validate the inventory with system owners and supporting evidence.
+5. Assess cryptographic exposure and migration complexity separately.
+6. Agree priorities, target-state options and supplier actions.
+7. Test proposed changes before production migration.
+8. Track decisions, exceptions, residual risk and progress through normal governance.
 
 ## Scope and limitations
 
-PQC-Compass is a planning and assessment resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation or product is quantum-safe.
+PQC Compass is an independent assessment and planning resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation, service or product is quantum-safe.
 
-Assessment results depend on the scope, evidence and expertise applied. A partial inventory, external TLS check or general vendor statement cannot establish complete cryptographic exposure or readiness. Organisations should adapt the material to their own technology, risk appetite, legal obligations and sector requirements.
+The quality of an assessment depends on its scope, evidence and the experience of the people conducting it. A perimeter TLS check, partial inventory or general supplier statement cannot establish complete cryptographic exposure or readiness.
 
-Do not place private keys, credentials, secrets, personal data or confidential organisational information in public issues or contributions. Keep completed internal assessments in approved organisational repositories.
+Organisations should adapt the material to their technology, risk appetite, legal obligations, sector requirements and supplier arrangements. Always validate technical decisions against current standards and product documentation.
 
-## Maintenance approach
+Do not place private keys, credentials, secrets, personal data or confidential organisational information in public issues or contributions. Completed internal assessments should be stored in approved organisational repositories.
 
-The repository contains documents and templates only. It has no software packages, runtime components, agents, API integrations or backend services. Maintenance focuses on reviewing standards references, source links, methodology and template quality. See [MAINTENANCE.md](MAINTENANCE.md).
+## Maintenance
 
-## Contributing
-
-Suggestions and peer review are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or submitting a change.
+This repository deliberately avoids software dependencies and runtime components. Maintenance is focused on reviewing standards references, technical guidance and templates. See [MAINTENANCE.md](MAINTENANCE.md).
 
 ## Author
 
@@ -94,6 +84,6 @@ LinkedIn: https://www.linkedin.com/in/santhoshk1/
 
 ## Licence
 
-Unless otherwise stated, the documentation and templates are available under the Creative Commons Attribution 4.0 International licence. See [LICENSE.md](LICENSE.md). Third-party standards and publications remain subject to their own terms.
+Unless a file states otherwise, the material is available under the Creative Commons Attribution 4.0 International licence. See [LICENSE.md](LICENSE.md).
 
-**Last reviewed:** 27 November 2026
+**Content review date:** 2026-11-27

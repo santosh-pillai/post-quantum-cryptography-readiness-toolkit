@@ -1,46 +1,42 @@
-# Contributing to PQC-Compass
+# Contributing
 
-Contributions are welcome. The aim is to keep the toolkit accurate, practical and useful to security and technology teams.
+Contributions are welcome. The aim is to keep PQC Compass accurate, clear and useful to security and technology professionals.
 
 ## Useful contributions
 
 - Corrections to standards references, publication status or links.
-- Practical assessment questions and evidence requirements.
-- Vendor-neutral architecture considerations.
-- Improvements to inventory, migration and supplier templates.
+- Improvements to assessment questions and evidence requirements.
+- Practical examples of cryptographic inventory and migration planning.
+- Vendor-neutral architecture guidance.
 - Guidance for PKI, identity, cloud, applications and long-lived data.
-- Peer review of assessment methods and decision criteria.
-- Lessons that can be shared without disclosing confidential information.
+- Peer review of the assessment approach.
+- Lessons that can be shared without exposing confidential information.
 
 ## Contribution principles
 
-1. Cite an authoritative source for standards and technical claims.
-2. State whether a source is final, draft, proposed or vendor-reported.
+1. Support standards and technical claims with authoritative sources.
+2. State whether a reference is final, draft, proposed or vendor-reported.
 3. Include publication dates and the date the information was checked.
 4. Explain the intended audience, scope and limitations.
-5. Do not present an illustrative scoring method as a NIST-defined model.
+5. Do not describe an illustrative scoring method as a NIST-defined model.
 6. Do not recommend proprietary cryptography or custom protocol constructions.
-7. Keep the guidance vendor-neutral unless a product example is clearly identified and dated.
+7. Keep product examples specific, dated and supported by evidence.
 8. Do not include confidential information, credentials, private keys, tokens or personal data.
 
 ## How to contribute
 
-1. Open an issue with the proposed change and its intended benefit.
-2. For a substantial change, identify the affected pages and sources.
-3. Submit a pull request with a clear description.
-4. Check internal links and table formatting.
-5. Update the changelog and relevant review date.
+1. Open an issue describing the proposed change and why it is useful.
+2. Identify the affected files and supporting references.
+3. Submit a pull request with a clear summary.
+4. Check internal links, formatting and source accuracy.
+5. Update the changelog and review date when the change is material.
 
 ## Writing style
 
-Use clear professional English. Expand acronyms on first use. Distinguish facts, assumptions, recommendations and examples. Use dates in YYYY-MM-DD format in templates. Avoid unsupported predictions and fear-based language.
+Use clear professional English. Expand acronyms on first use. Distinguish facts, assumptions and recommendations. Avoid unsupported predictions, sales language and unnecessary technical jargon.
+
+Use dates in YYYY-MM-DD format in templates. Do not use decorative symbols or stylised punctuation.
 
 ## Review
 
-A contribution may be revised or declined if its claims cannot be validated, it falls outside the project's scope or it could encourage unsafe implementation. Technical guidance may require subject matter review before it is used in an organisational environment.
-
-## Attribution
-
-**Author:** Santosh Pillai  
-**Website:** https://santoshpillai.com  
-**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
+Contributions may be revised or declined if claims cannot be checked, the material is outside the project's scope or it could encourage unsafe implementation. Technical guidance should receive appropriate subject matter review before organisational use.

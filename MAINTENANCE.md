@@ -1,56 +1,46 @@
-# Maintenance and Review Approach
+# Maintenance
 
 ## Project scope
 
-PQC-Compass is a documentation and template repository. It does not include a scanner, agent, hosted service, software package, API integration or backend. Maintenance therefore focuses on the accuracy of references, assessment methods, templates and architecture guidance.
+PQC Compass is a document and template repository. It does not contain a scanner, agent, hosted service, executable cryptographic component, software package or API integration.
 
-## Suggested review schedule
+Maintenance is focused on the accuracy of the written guidance, standards references, templates and links. The repository does not require package updates or routine software vulnerability patching.
 
-| Content | Planned review | Earlier review trigger |
+## Review schedule
+
+| Area | Planned review | Earlier review trigger |
 |---|---|---|
-| Standards reference | Quarterly | A new publication, erratum, revision or withdrawal |
-| PQC fundamentals | Annually | A material change in authoritative guidance |
-| Readiness questionnaire and scoring | Annually | Methodology feedback or a change in standards |
-| Inventory and supplier templates | Annually | New recurring evidence requirements |
-| Migration and architecture guidance | Annually | New protocol profiles or implementation guidance |
-| CISO and board resources | Annually | A material change in programme priorities |
+| NIST and other standards references | Quarterly | New publication, erratum, revision or withdrawal |
+| PQC fundamentals | Annually | Material change in authoritative guidance |
+| Assessment questions and scoring | Annually | Feedback showing that the method is unclear or misleading |
+| Inventory and supplier templates | Annually | A recurring evidence requirement changes |
+| Architecture and migration guidance | Annually | A relevant protocol profile or implementation guide changes |
+| Executive guidance | Annually | Material change in programme priorities or source guidance |
 
-These are review targets, not a claim that external products or standards are monitored continuously.
+These are planned review intervals. They do not imply continuous monitoring of external publications or vendor products.
 
-## Content update process
+## Update process
 
 1. Identify the source or issue that requires a change.
-2. Confirm that the source is authoritative and current.
-3. Record the publication identifier, status and date checked.
-4. Explain which guidance or templates are affected.
-5. Update the relevant pages and internal links.
-6. Request technical peer review for material changes.
-7. Record the change in the changelog.
-8. Update the review date.
+2. Check the source and confirm its current status.
+3. Record the publication date and date checked.
+4. Identify which pages and templates are affected.
+5. Update the relevant material and internal links.
+6. Request technical review for changes that affect design or assessment conclusions.
+7. Record material changes in the changelog.
+8. Update the content review date.
 
-## Editorial and technical controls
+## Editorial and technical standards
 
-- Use primary standards and regulator publications where possible.
-- Distinguish final publications from drafts, proposals and vendor statements.
-- Avoid unqualified product capability claims.
-- Avoid universal migration deadlines unless they are directly applicable and sourced.
-- Explain scoring assumptions and limitations.
+- Prefer primary standards and regulator publications.
+- Distinguish final publications from drafts and proposals.
+- Avoid unqualified product support claims.
+- Do not state universal migration deadlines without a directly applicable source.
+- Explain the limitations of assessment scores.
 - Keep examples fictional and free of confidential information.
-- Do not publish custom cryptographic algorithms or protocol constructions.
+- Do not publish custom algorithms or cryptographic protocol designs.
 
-## Version approach
+## Review record
 
-- Major version: significant changes to methodology that could affect assessment outcomes.
-- Minor version: new guidance, assessment topics, templates or architecture patterns.
-- Patch version: corrections, link changes and editorial clarification.
-
-## Current review
-
-**Last reviewed:** 27 November 2026  
-**Next planned review:** February 2027, or earlier if an authoritative source changes materially.
-
-## Attribution
-
-**Author:** Santosh Pillai  
-**Website:** https://santoshpillai.com  
-**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
+**Last reviewed:** 2026-11-27  
+**Next planned review:** 2027-02, or earlier if an authoritative source changes materially.

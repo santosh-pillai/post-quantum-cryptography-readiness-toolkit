@@ -2,7 +2,7 @@
 
 Use this template to prepare an evidence-based leadership briefing. Replace the prompts with organisation-specific information. Focus on business impact, decisions and investment rather than algorithm detail.
 
-## Slide 1: Purpose and decisions required
+## 1. Purpose and decisions required
 
 **Purpose:** [Explain why the briefing is being presented.]
 
@@ -12,16 +12,15 @@ Use this template to prepare an evidence-based leadership briefing. Replace the 
 3. Require critical suppliers to provide evidence and transition plans.
 4. Confirm risk ownership and escalation approach.
 
-## Slide 2: Why the issue matters
+## 2. Why this matters
 
-- Public-key cryptography is used in secure communications, identity, certificates, software signing and third-party services.
-- Future quantum computing capabilities could threaten some widely deployed public-key algorithms.
-- Information captured today may remain sensitive for many years.
-- Migration requires time for discovery, supplier engagement, architecture, interoperability testing and operational change.
+Public-key cryptography is used in secure communications, identity, certificates, software signing and third-party services. Future quantum computing capabilities could threaten some widely deployed public-key algorithms.
+
+Information captured today may remain sensitive for many years. Migration requires time for discovery, supplier engagement, architecture, interoperability testing and operational change.
 
 **Organisation-specific context:** [Critical information, service lifetimes, sector requirements and external dependencies.]
 
-## Slide 3: Current position
+## 3. Current position
 
 | Area | Current state | Evidence and confidence |
 |---|---|---|
@@ -34,7 +33,7 @@ Use this template to prepare an evidence-based leadership briefing. Replace the 
 
 Distinguish confirmed findings from assumptions, supplier declarations and unknowns.
 
-## Slide 4: Material risks and gaps
+## 4. Material risks and gaps
 
 | Finding | Business impact | Evidence confidence | Proposed action |
 |---|---|---|---|
@@ -42,7 +41,7 @@ Distinguish confirmed findings from assumptions, supplier declarations and unkno
 | [Finding] | [Impact] | [Confidence] | [Action] |
 | [Finding] | [Impact] | [Confidence] | [Action] |
 
-## Slide 5: Proposed approach
+## 5. Proposed approach
 
 1. Mobilise governance and agree scope.
 2. Discover and validate cryptographic dependencies.
@@ -52,7 +51,7 @@ Distinguish confirmed findings from assumptions, supplier declarations and unkno
 6. Pilot, test and migrate in controlled waves.
 7. Maintain governance and standards monitoring.
 
-## Slide 6: Investment and resources
+## 6. Investment and resources
 
 | Requirement | Estimate or request | Rationale |
 |---|---|---|
@@ -64,7 +63,7 @@ Distinguish confirmed findings from assumptions, supplier declarations and unkno
 
 State assumptions and confidence. Do not present unvalidated migration costs as approved estimates.
 
-## Slide 7: Roadmap and measures
+## 7. Roadmap and measures
 
 | Milestone | Target date | Owner | Completion evidence |
 |---|---|---|---|
@@ -75,7 +74,7 @@ State assumptions and confidence. Do not present unvalidated migration costs as 
 | Pilot completed | [Date] | [Role] | [Test evidence] |
 | Migration waves approved | [Date] | [Role] | [Funded plan] |
 
-## Slide 8: Decisions and next steps
+## 8. Decisions and next steps
 
 **Board decisions:** [List decisions, owners and dates.]
 
@@ -87,8 +86,4 @@ State assumptions and confidence. Do not present unvalidated migration costs as 
 
 ## Reporting cautions
 
-Do not claim the organisation is quantum-safe based on an incomplete inventory. Do not equate a readiness score with cryptographic security. Do not imply that all symmetric cryptography must be replaced. Do not present vendor roadmap features as current capabilities. Keep migration complexity separate from cryptographic risk. Cite current authoritative standards and identify their publication status.
-
-**Author:** Santosh Pillai  
-**Website:** https://santoshpillai.com  
-**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
+Do not claim the organisation is quantum-safe based on an incomplete inventory. Do not equate a readiness score with cryptographic security. Do not imply that all symmetric cryptography must be replaced. Do not present supplier roadmap features as current capabilities. Keep migration complexity separate from cryptographic risk. Cite current authoritative standards and identify their publication status.

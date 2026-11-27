@@ -1,4 +1,4 @@
-# CISO Handbook: Governing the Post-Quantum Transition
+# CISO Guidance for the Post-Quantum Transition
 
 ## Executive perspective
 
@@ -8,13 +8,13 @@ The CISO's role is to establish accountability, connect technical discovery to b
 
 ## What security leaders should understand
 
-A sufficiently capable, fault-tolerant quantum computer could undermine some widely used public-key cryptographic mechanisms. The timing is uncertain, but preparation requires time. Inventories, supplier engagement, architecture changes and PKI transitions can take years.
+A sufficiently capable, fault-tolerant quantum computer could undermine some widely used public-key cryptography. The timing remains uncertain, but preparation requires time. Inventories, supplier engagement, architecture changes and PKI transitions may take years.
 
-Information captured today may remain sensitive for many years. This makes confidentiality lifetime an important part of risk prioritisation.
+Information captured today may remain sensitive for many years. Confidentiality lifetime is therefore an important part of risk prioritisation.
 
-PQC affects more than key exchange. Digital signatures, certificates, identity, software distribution, hardware, vendors and long-lived records may also be affected.
+PQC affects more than key establishment. Digital signatures, certificates, identity, software distribution, hardware, suppliers and long-lived records may also be affected.
 
-NIST has published FIPS 203 for ML-KEM, FIPS 204 for ML-DSA and FIPS 205 for SLH-DSA. NIST IR 8547, published as final in October 2026, describes its transition approach.
+NIST has published FIPS 203 for ML-KEM, FIPS 204 for ML-DSA and FIPS 205 for SLH-DSA. NIST IR 8547, published as final in October 2026, describes NIST's transition approach.
 
 A perimeter scan, supplier announcement or single maturity score cannot establish complete enterprise readiness.
 
@@ -24,7 +24,7 @@ A perimeter scan, supplier announcement or single maturity score cannot establis
 - Appoint an executive sponsor and accountable programme owner.
 - Define scope, risk appetite, reporting and escalation.
 - Establish a working group across architecture, infrastructure, application, PKI, procurement, legal, privacy, data and business teams.
-- Ensure that major decisions and exceptions are recorded.
+- Ensure material decisions and exceptions are recorded.
 
 ### Risk management
 - Identify long-lived sensitive information.
@@ -39,14 +39,14 @@ A perimeter scan, supplier announcement or single maturity score cannot establis
 - Ensure that migration is tested for interoperability, performance and operational support.
 - Avoid custom cryptographic algorithms and unsupported protocol constructions.
 
-### Third-party risk
+### Supplier risk
 - Obtain product, version and region-specific evidence from critical suppliers.
-- Distinguish deployed capabilities from preview, roadmap and research statements.
+- Distinguish deployed capability from preview, roadmap and research statements.
 - Include migration support and change notification in procurement discussions.
 
 ### Reporting
-- Report inventory coverage, evidence quality, material exposures, supplier gaps, target-state decisions, migration progress and decisions required.
-- Avoid claims that the organisation is quantum-safe when the assessment scope is incomplete.
+- Report inventory coverage, evidence quality, material exposure, supplier gaps, target-state decisions, migration progress and decisions required.
+- Avoid claims that the organisation is quantum-safe when assessment scope is incomplete.
 
 ## Questions for management
 
@@ -58,7 +58,7 @@ A perimeter scan, supplier announcement or single maturity score cannot establis
 6. Do critical suppliers have product-specific transition plans?
 7. Which systems are difficult to upgrade or replace?
 8. Can applications and services change cryptographic profiles safely?
-9. Have identity, certificate, signature, protocol and hardware impacts been tested?
+9. Have identity, certificates, signatures, protocols and hardware been considered?
 10. What funding, skills and decisions are needed?
 
 ## First 90 days: an illustrative plan
@@ -66,7 +66,7 @@ A perimeter scan, supplier announcement or single maturity score cannot establis
 | Period | Focus | Example outputs |
 |---|---|---|
 | Days 1 to 30 | Mobilise and scope | Sponsor, charter, working group, critical service shortlist and supplier tiers |
-| Days 31 to 60 | Discover and validate | Initial inventory, coverage statement, supplier evidence requests and key unknowns |
+| Days 31 to 60 | Discover and validate | Initial inventory, coverage statement, supplier requests and key unknowns |
 | Days 61 to 90 | Assess and plan | Risk priorities, target-state decisions, migration work packages and executive briefing |
 
 This is an illustrative structure. Large or complex organisations may need more time for discovery and validation.
@@ -75,7 +75,7 @@ This is an illustrative structure. Large or complex organisations may need more 
 
 Use indicators that are supported by evidence:
 - Critical business services in scope.
-- Inventory coverage and confidence.
+- Inventory coverage and evidence confidence.
 - Priority dependencies with accountable owners.
 - Critical suppliers with product-specific evidence.
 - Priority services with approved target-state decisions.
@@ -102,7 +102,7 @@ Avoid setting an enterprise-wide migration deadline before understanding the inv
 
 - [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)
 - [NIST PQC standards and publications](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications)
-- [NIST NCCoE Migration to PQC](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
+- [NIST NCCoE migration FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
 - [NIST CSWP 39upd1](https://csrc.nist.gov/pubs/cswp/39/upd1/final)
 
 **Author:** Santosh Pillai  

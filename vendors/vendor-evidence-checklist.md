@@ -1,0 +1,47 @@
+# PQC Vendor Evidence Checklist
+
+Use this checklist with the [Vendor Assessment Questionnaire](vendor-assessment-questionnaire.md). Request evidence that is proportionate to the supplier's criticality and the sensitivity of the information it processes.
+
+| Evidence | What to request | What to check |
+|---|---|---|
+| Cryptographic inventory | Algorithms, protocols, purpose and components | Is the scope product-specific? |
+| Product support matrix | Standards, profiles, versions, regions and configuration | Is support available now or planned? |
+| Architecture documentation | Trust boundaries, protocol termination, PKI and key management | Are managed components and subcontractors included? |
+| Release notes | First supported release and known limitations | Is that release in use? |
+| Protocol profile | Published specification or standard reference | Is it final, draft or experimental? |
+| Interoperability testing | Test setup, peer implementations, versions and results | Does the test cover the organisation's counterparties? |
+| Performance testing | Latency, throughput, CPU, memory and network impact | Are workload assumptions clear? |
+| Certificate lifecycle | Issuance, validation, renewal and revocation | Are relying parties included? |
+| HSM and KMS | Supported firmware, APIs and key types | Does evidence apply to the deployed model? |
+| Security assurance | Relevant module validation or evaluation | Does the scope match the exact product and version? |
+| Migration plan | Dependencies, milestones, customer actions and rollback | Are owners and dates committed? |
+| Update process | Handling of cryptographic defects and standards changes | Are notification and remediation commitments clear? |
+| Contractual terms | Support scope and lifecycle obligations | Has legal and procurement reviewed the terms? |
+
+## Evidence review record
+
+For each item, record the evidence title, supplier, product and version, source location, date issued, date reviewed, evidence owner, scope, exclusions and reviewer conclusion.
+
+## Warning signs
+
+- A general quantum-safe claim without a standard or use case.
+- Roadmap dates presented as current product support.
+- Evidence for a different product, version or region.
+- No visibility of critical subcontractors.
+- Hybrid support described without a protocol reference.
+- No interoperability test evidence.
+- No explanation of fallback or downgrade behaviour.
+- No certificate, key or trust-store migration plan.
+- Certification claims without a verifiable certificate and scope.
+
+## Assessment outcome
+
+**Sufficient for planning:** evidence supports the stated capability within the defined scope.
+
+**Conditional:** material gaps remain and have agreed actions.
+
+**Insufficient:** evidence does not support the supplier's claim or the intended use.
+
+**Not applicable:** the reason is documented and approved.
+
+A satisfactory supplier response does not prove that a product is suitable for a particular workload. Customer-side architecture and interoperability validation remain necessary.

@@ -1,29 +1,19 @@
 # Changelog
 
-This file records material changes to the documentation and templates.
+## 2.0.0 - 2026-11-27
 
-## 0.2.0 - 2026-11-27
+The repository has been restructured as a new enterprise PQC readiness and migration resource.
 
-### Added
-- PQC fundamentals and standards reference.
-- Enterprise assessment methodology.
-- Cryptographic agility and supplier dependency guidance.
-- Vendor readiness questionnaire and evidence checklist.
-- Architecture discovery checklist.
-- Enterprise migration playbook.
-- Enterprise, cloud, PKI and cryptographic agility architecture guidance.
-- CISO handbook and board briefing template.
-- Vendor, critical data, action plan and board decision CSV templates.
-- Contribution, security, licence and maintenance guidance.
+### Changes
+- Replaced the previous document structure.
+- Grouped the material into fundamentals, assessment, inventory, supplier assessment, architecture, migration and governance.
+- Added a clear distinction between assessment guidance and technical implementation.
+- Added supplier and evidence templates.
+- Added architecture guidance for PKI, cloud and cryptographic agility.
+- Added executive guidance and management reporting templates.
+- Removed duplicate assessment and migration documents.
+- Kept the repository documentation-only, with no software dependencies.
 
-### Updated
-- Reworked the project overview and navigation.
-- Added references to NIST IR 8547 final and CSWP 39upd1 final.
+## 1.0.0
 
-## 0.1.0 - Initial toolkit
-
-- Cryptographic inventory guide and CSV.
-- Readiness questionnaire and scoring guide.
-- Risk prioritisation matrix.
-- Migration roadmap.
-- Executive assessment report template.
+Initial repository content.
