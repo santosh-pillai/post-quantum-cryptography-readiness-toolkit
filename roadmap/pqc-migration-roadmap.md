@@ -343,3 +343,7 @@ Organizations should align their activities with applicable regulatory requireme
 - [PQC Risk Prioritization Matrix](../assessment/pqc-risk-prioritization-matrix.md)
 - [PQC Assessment Scoring Guide](../tools/pqc-assessment-scoring-guide.md)
 - [PQC Executive Assessment Report Template](../templates/pqc-executive-assessment-report.md)
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
