@@ -223,3 +223,7 @@ Risk priorities should reflect documented exposure and business context. Migrati
 - [PQC Risk Prioritization Matrix](../assessment/pqc-risk-prioritization-matrix.md)
 - [PQC Assessment Scoring Guide](../tools/pqc-assessment-scoring-guide.md)
 - [PQC Migration Roadmap](../roadmap/pqc-migration-roadmap.md)
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
