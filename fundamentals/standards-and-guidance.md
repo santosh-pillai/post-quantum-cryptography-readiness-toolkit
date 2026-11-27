@@ -61,3 +61,7 @@ For each reference, record the publication identifier, issuing body, status, pub
 Distinguish final standards from drafts and proposals. Do not copy a deadline or migration requirement into policy without confirming its scope and applicability.
 
 **Last checked:** 2026-11-27
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
