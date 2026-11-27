@@ -266,3 +266,7 @@ This guide supports internal PQC readiness and migration planning. It does not e
 - [PQC Assessment Scoring Guide](../tools/pqc-assessment-scoring-guide.md)
 - [PQC Migration Roadmap](../roadmap/pqc-migration-roadmap.md)
 - [PQC Executive Assessment Report Template](../templates/pqc-executive-assessment-report.md)
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
