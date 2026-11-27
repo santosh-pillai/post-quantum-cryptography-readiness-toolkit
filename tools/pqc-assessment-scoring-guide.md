@@ -38,10 +38,10 @@ The following bands are proposed internal screening guidance. They are not NIST-
 
 | Score | Indicative Status | Suggested Response |
 |---|---|---|
-| 0–24% | Initial | Establish accountability, scope, and a baseline discovery plan |
-| 25–49% | Developing | Address major gaps in inventory, ownership, and risk assessment |
-| 50–74% | Advancing | Validate coverage, resolve dependencies, and develop migration plans |
-| 75–100% | More Established | Validate evidence, test migration assumptions, and maintain governance |
+| 0-24% | Initial | Establish accountability, scope, and a baseline discovery plan |
+| 25-49% | Developing | Address major gaps in inventory, ownership, and risk assessment |
+| 50-74% | Advancing | Validate coverage, resolve dependencies, and develop migration plans |
+| 75-100% | More Established | Validate evidence, test migration assumptions, and maintain governance |
 
 A high overall score must not conceal a critical weakness in an individual control area.
 
@@ -114,3 +114,7 @@ Assign an accountable owner for maintaining the assessment and obtaining evidenc
 This guide provides a practical assessment approach and proposed scoring interpretation. It does not establish a recognized certification or replace a detailed cryptographic inventory, technical validation, threat assessment, or formal risk assessment.
 
 Organizations should align their implementation with applicable regulatory requirements, current standards, and guidance from recognized bodies, including NIST.
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
