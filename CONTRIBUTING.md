@@ -15,7 +15,7 @@ Contributions are welcome. The aim is to keep PQC Compass accurate, clear and us
 ## Contribution principles
 
 1. Support standards and technical claims with authoritative sources.
-2. State whether a reference is final, draft, proposed or vendor-reported.
+2. State whether a reference is final, draft, proposed, selected for standardisation or vendor-reported.
 3. Include publication dates and the date the information was checked.
 4. Explain the intended audience, scope and limitations.
 5. Do not describe an illustrative scoring method as a NIST-defined model.
@@ -40,3 +40,7 @@ Use dates in YYYY-MM-DD format in templates. Do not use decorative symbols or st
 ## Review
 
 Contributions may be revised or declined if claims cannot be checked, the material is outside the project's scope or it could encourage unsafe implementation. Technical guidance should receive appropriate subject matter review before organisational use.
+
+**Project maintainer:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
