@@ -155,3 +155,7 @@ Prioritize actions based on the organization's risk exposure and business contex
 ## Limitations
 
 This questionnaire supports an initial organizational assessment. It does not replace detailed cryptographic discovery, specialist engineering analysis, vendor validation, or an organization-specific migration strategy.
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
