@@ -30,3 +30,7 @@ The repository has been restructured as a new enterprise PQC readiness and migra
 ## 1.0.0
 
 Initial repository content.
+
+**Maintained by:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
