@@ -45,3 +45,7 @@ For each item, record the evidence title, supplier, product and version, source 
 **Not applicable:** the reason is documented and approved.
 
 A satisfactory supplier response does not prove that a product is suitable for a particular workload. Customer-side architecture and interoperability validation remain necessary.
+
+**Author:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
