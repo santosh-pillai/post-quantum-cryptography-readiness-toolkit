@@ -75,9 +75,29 @@ The purpose matters. ML-KEM, for example, is a key-encapsulation mechanism. ML-D
 | Status | Verified, declared, unknown or under review |
 | Action | Required follow-up and owner |
 
-Use the [cryptographic inventory CSV](cryptographic-inventory.csv) as a starting point.
+Use the [cryptographic inventory CSV](cryptographic-inventory.csv) as the enterprise-level starting point.
 
-## 6. Include long-lived sensitive information
+## 6. Cryptographic Bill of Materials (CBOM)
+
+A Cryptographic Bill of Materials is a structured record of cryptographic components and their dependencies. It can provide a more detailed view than a service-level inventory, particularly where applications, libraries, protocols and hardware depend on multiple cryptographic components.
+
+For this repository, CBOM is used as a practical inventory concept. The accompanying CSV is a lightweight documentation template, not a claim of conformance with a specific industry exchange format or CBOM standard.
+
+A useful CBOM record may identify:
+- The application, service or parent component that depends on the cryptographic component.
+- The component name, type, version and supplier.
+- The cryptographic algorithm, parameters and function.
+- The protocol or standard profile in which it is used.
+- The source, package, module, device, service or configuration location.
+- The relationship to other components, such as uses, includes, calls, relies on or is provided by.
+- The discovery method, evidence source, date and confidence.
+- The accountable owner and review status.
+
+Use the [CBOM template](cryptographic-bom-template.csv) to record component-level information. Link its Parent_Asset_ID to the relevant Asset_ID in the main cryptographic inventory wherever practical. Use stable identifiers so that dependencies can be traced across application, infrastructure and supplier records.
+
+Do not treat a CBOM as proof that discovery is complete. Its coverage depends on the sources examined, the visibility available and the validation performed by technical owners. Record limitations and unknowns explicitly.
+
+## 7. Include long-lived sensitive information
 
 Work with data owners to identify information that must remain confidential for a long period. Consider archives, backups, replicated datasets, regulated records, intellectual property and information handled by external providers.
 
@@ -85,7 +105,7 @@ Do not assume that the data retention period and confidentiality lifetime are al
 
 Use the [critical information register](critical-information-register.csv) to record this context.
 
-## 7. Validate the entries
+## 8. Validate the entries
 
 For material dependencies, confirm:
 - The system and product version are correct.
@@ -93,25 +113,26 @@ For material dependencies, confirm:
 - The cryptographic purpose is understood.
 - The owner and supplier are identified.
 - The evidence is current and relevant.
+- The component relationship and parent asset are clear where a CBOM record is used.
 - Any missing information is recorded as an open item.
 
 Evidence confidence can be described as Verified, Corroborated, Declared or Unknown.
 
-## 8. Keep risk separate from migration complexity
+## 9. Keep risk separate from migration complexity
 
-The inventory should support two related but distinct assessments.
+The inventory should support distinct assessments.
 
-Cryptographic risk considers sensitivity, confidentiality lifetime, business impact, cryptographic purpose and exposure.
+Cryptographic risk considers sensitivity, confidentiality lifetime, business impact, cryptographic purpose and exposure. Confidentiality exposure and signature or trust exposure should be considered separately where relevant.
 
 Migration complexity considers product support, architecture dependencies, supplier readiness, hardware, interoperability, performance and system lifecycle.
 
 A difficult migration does not make the underlying risk lower.
 
-## 9. Protect the inventory
+## 10. Protect the inventory
 
 A completed inventory may reveal sensitive architecture and technology information. Store it in an approved internal repository, restrict access and apply the organisation's data classification and retention rules. Never store private keys, passwords, tokens or secret material in the inventory.
 
-## 10. Maintain the inventory
+## 11. Maintain the inventory
 
 Update records when applications, suppliers, protocols, infrastructure, certificates or cryptographic configurations change. Assign review dates to important records. Report coverage and confidence rather than claiming completeness without evidence.
 
