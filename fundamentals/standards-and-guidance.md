@@ -11,9 +11,9 @@ This page is a starting point for standards research. The issuing organisations 
 | [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) | SLH-DSA stateless hash-based signatures | Digital signature use cases and implementation trade-offs |
 | [SP 800-227](https://csrc.nist.gov/pubs/sp/800/227/final) | Recommendations for key-encapsulation mechanisms | Secure use and implementation considerations for KEMs |
 | [IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) | Transition to Post-Quantum Cryptography Standards | NIST's approach to replacing quantum-vulnerable standards |
-| [CSWP 39upd1](https://csrc.nist.gov/pubs/cswp/39/upd1/final) | Strategies and practices for cryptographic agility | Planning for controlled changes to cryptographic algorithms and implementations |
+| [CSWP 39upd1](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final) | Strategies and practices for cryptographic agility | Planning for controlled changes to cryptographic algorithms and implementations |
 
-FIPS 203, FIPS 204 and FIPS 205 were published on 2024-08-13. SP 800-227 was published on 2025-09-18. CSWP 39upd1 was published on 2026-06-29. IR 8547 was published on 2026-10-27.
+FIPS 203, FIPS 204 and FIPS 205 were published on 2024-08-13. SP 800-227 was published on 2025-09-18. CSWP 39upd1 was finalised on 2026-06-29. IR 8547 was finalised on 2026-10-27.
 
 ## How to interpret these standards
 
@@ -22,6 +22,16 @@ ML-KEM is used to establish shared secret material. The resulting secret can be 
 ML-DSA and SLH-DSA are signature standards. They are not interchangeable with a key-encapsulation mechanism.
 
 Algorithm selection depends on the use case, applicable protocol profile, product support, implementation assurance, key management, performance and interoperability. A standards mapping alone does not establish that a product is suitable.
+
+## Additional NIST standardisation work
+
+The three FIPS publications above are NIST's initial PQC standards. NIST continues work on additional algorithms. Their selection or evaluation status should not be confused with final publication.
+
+- **FIPS 206:** NIST has selected the Falcon signature algorithm for FIPS 206. The NIST standardisation page listed FIPS 206 as in development when this page was checked on 2026-11-27.
+- **HQC:** NIST selected HQC for standardisation on 2025-03-11 as an additional key-encapsulation mechanism. Selection for standardisation does not mean that a final FIPS has been published.
+- **Additional digital signatures:** NIST IR 8610, finalised on 2026-05-14, reports that nine candidate schemes were selected to continue to a third round of evaluation. These are candidates, not final standards.
+
+For current status, refer to the [NIST PQC standardisation process](https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization) and [NIST IR 8610](https://csrc.nist.gov/pubs/ir/8610/final).
 
 ## NIST transition planning milestones
 
@@ -38,7 +48,7 @@ These federal milestones are not universal legal deadlines for private-sector or
 
 ## Important publication notes
 
-The NIST FIPS 203 page includes a planning note dated 2025-11-17 about an issue identified for a future update or revision. Review the errata material linked from the publication page before making implementation decisions.
+The NIST FIPS 203 page includes a planning note dated 2025-11-17 about an issue identified for a future update or revision. The FIPS 204 page includes a planning note dated 2026-07-31 referring to minor issues that will be corrected in a future update or revision. Review the errata material linked from each publication page before making implementation decisions.
 
 NIST IR 8547 is NIST's transition approach. Its relevance to a particular organisation depends on jurisdiction, sector, contracts and applicable policy. Do not treat a US federal requirement as a universal legal requirement.
 
