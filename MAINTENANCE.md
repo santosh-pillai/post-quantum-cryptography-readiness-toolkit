@@ -49,3 +49,7 @@ These are planned review intervals. They do not imply continuous monitoring of e
 
 **Last reviewed:** 2026-11-27  
 **Next planned review:** 2027-02, or earlier if an authoritative source changes materially.
+
+**Maintained by:** Santosh Pillai  
+**Website:** https://santoshpillai.com  
+**LinkedIn:** https://www.linkedin.com/in/santhoshk1/
