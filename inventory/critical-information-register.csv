@@ -1,0 +1,2 @@
+Information_ID,Information_Asset,Data_Owner,Business_Service,Data_Classification,Confidentiality_Lifetime_or_Rationale,Retention_Period,Storage_and_Transfer_Locations,Current_Protection,Relevant_Cryptographic_Dependencies,Third_Party_or_Cloud_Provider,Impact_if_Disclosed,Evidence_Reference,Evidence_Date,Review_Date
+[ID],[Asset],[Owner],[Service],[Classification],[Duration or reason],[Retention],[Locations],[Controls],[Dependencies],[Supplier],[Impact],[Evidence ID],[YYYY-MM-DD],[YYYY-MM-DD]

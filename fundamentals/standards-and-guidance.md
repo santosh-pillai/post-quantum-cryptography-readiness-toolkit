@@ -1,0 +1,48 @@
+# PQC Standards and Guidance
+
+This page is a starting point for standards research. The issuing organisations remain authoritative. Read the relevant publication and check its current status, errata and revisions before using it in a design or organisational policy.
+
+## NIST standards
+
+| Publication | What it covers | Organisational relevance |
+|---|---|---|
+| [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) | ML-KEM key-encapsulation mechanism | Key establishment and shared secret generation |
+| [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) | ML-DSA digital signatures | Digital signature creation and verification |
+| [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) | SLH-DSA stateless hash-based signatures | Digital signature use cases and implementation trade-offs |
+| [SP 800-227](https://csrc.nist.gov/pubs/sp/800/227/final) | Recommendations for key-encapsulation mechanisms | Secure use and implementation considerations for KEMs |
+| [IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) | Transition to Post-Quantum Cryptography Standards | NIST's approach to replacing quantum-vulnerable standards |
+| [CSWP 39upd1](https://csrc.nist.gov/pubs/cswp/39/upd1/final) | Strategies and practices for cryptographic agility | Planning for controlled changes to cryptographic algorithms and implementations |
+
+FIPS 203, FIPS 204 and FIPS 205 were published on 2024-08-13. SP 800-227 was published on 2025-09-18. CSWP 39upd1 was published on 2026-06-29. IR 8547 was published on 2026-10-27.
+
+## How to interpret these standards
+
+ML-KEM is used to establish shared secret material. The resulting secret can be used with symmetric cryptography for encryption and authentication.
+
+ML-DSA and SLH-DSA are signature standards. They are not interchangeable with a key-encapsulation mechanism.
+
+Algorithm selection depends on the use case, applicable protocol profile, product support, implementation assurance, key management, performance and interoperability. A standards mapping alone does not establish that a product is suitable.
+
+## Important publication notes
+
+The NIST FIPS 203 page includes a planning note dated 2025-11-17 about an issue identified for a future update or revision. Review the errata material linked from the publication page before making implementation decisions.
+
+NIST IR 8547 is NIST's transition approach. Its relevance to a particular organisation depends on jurisdiction, sector, contracts and applicable policy. Do not treat a US federal requirement as a universal legal requirement.
+
+## Other useful references
+
+- [NIST PQC publications](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications)
+- [NIST NCCoE migration FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
+- [NIST cryptographic standards and guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
+- [IETF RFC Editor](https://www.rfc-editor.org/)
+- [ETSI Quantum Safe Cryptography](https://www.etsi.org/technologies/quantum-safe-cryptography)
+- [Open Quantum Safe](https://openquantumsafe.org/)
+
+Open-source research projects can support learning and experimentation. Their inclusion does not establish production suitability or assurance.
+
+## Maintaining a standards register
+
+For each reference, record the publication identifier, issuing body, status, publication date, date checked, relevant section, impacted service, applicability decision, owner and next review date.
+
+Distinguish final standards from drafts and proposals. Do not copy a deadline or migration requirement into policy without confirming its scope and applicability.
