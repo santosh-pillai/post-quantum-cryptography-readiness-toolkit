@@ -4,7 +4,7 @@
 
 This assessment helps digital asset businesses identify cryptographic dependencies that may need attention as they prepare for post-quantum cryptography (PQC). It is intended for exchanges, custodians, wallet providers, tokenisation platforms, blockchain infrastructure operators and organisations that support digital asset services.
 
-It extends the main PQC Compass assessment. It is not a certification, blockchain security audit, smart contract audit or assurance that a network, wallet or asset is quantum-safe.
+It extends the main Post-Quantum Cryptography Readiness Toolkit assessment. It is not a certification, blockchain security audit, smart contract audit or assurance that a network, wallet or asset is quantum-safe.
 
 ## Assessment scope
 
