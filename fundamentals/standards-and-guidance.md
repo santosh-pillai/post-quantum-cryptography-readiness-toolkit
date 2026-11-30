@@ -27,11 +27,11 @@ Algorithm selection depends on the use case, applicable protocol profile, produc
 
 The three FIPS publications above are NIST's initial PQC standards. NIST continues work on additional algorithms. Their selection or evaluation status should not be confused with final publication.
 
-- **FIPS 206:** NIST has selected the Falcon signature algorithm for FIPS 206. The NIST standardisation page listed FIPS 206 as in development when this page was checked on 2026-11-27.
+- **FIPS 206:** NIST has selected the Falcon signature algorithm for FIPS 206. The NIST standardisation page listed FIPS 206 as in development when this page was checked on 2026-11-30.
 - **HQC:** NIST selected HQC for standardisation on 2025-03-11 as an additional key-encapsulation mechanism. Selection for standardisation does not mean that a final FIPS has been published.
-- **Additional digital signatures:** NIST IR 8610, finalised on 2026-05-14, reports that nine candidate schemes were selected to continue to a third round of evaluation. These are candidates, not final standards.
+- **Additional digital signatures:** NIST IR 8610, finalised on 2026-05-14, reports that nine candidates were selected for a third round of evaluation. NIST updated its notice on 2026-07-29 to record that the HAWK development team had withdrawn its candidate following a reported mathematical vulnerability. Check the current NIST candidate information before describing the number of active candidates. These schemes remain candidates, not final standards.
 
-For current status, refer to the [NIST PQC standardisation process](https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization) and [NIST IR 8610](https://csrc.nist.gov/pubs/ir/8610/final).
+For current status, refer to the [NIST PQC standardisation process](https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization), [NIST IR 8610](https://csrc.nist.gov/pubs/ir/8610/final) and [NIST's update on the third round of additional digital signature candidates](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc).
 
 ## NIST transition planning milestones
 
@@ -71,7 +71,7 @@ For each reference, record the publication identifier, issuing body, status, pub
 
 Distinguish final standards from drafts and proposals. Do not copy a deadline or migration requirement into policy without confirming its scope and applicability.
 
-**Last checked:** 2026-11-27
+**Last checked:** 2026-11-30
 
 **Author:** Santosh Pillai  
 **Website:** https://santoshpillai.com  
