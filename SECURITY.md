@@ -2,7 +2,7 @@
 
 ## Scope
 
-PQC Compass is a static documentation and template repository. It does not provide executable software, a hosted service, network scanning or cryptographic operations.
+Post-Quantum Cryptography Readiness Toolkit is a static documentation and template repository. It does not provide executable software, a hosted service, network scanning or cryptographic operations.
 
 ## Reporting an issue with the content
 
