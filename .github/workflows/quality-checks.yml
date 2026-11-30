@@ -289,14 +289,6 @@ jobs:
               raise SystemExit("Repository quality checks failed. See the job summary and quality-report.json.")
           PY
 
-      - name: Upload template source assets for review
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: template-source-assets
-          path: templates/
-          if-no-files-found: error
-
       - name: Upload detailed quality report
         if: always()
         uses: actions/upload-artifact@v4
