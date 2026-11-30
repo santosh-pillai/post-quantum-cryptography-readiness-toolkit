@@ -1,6 +1,6 @@
 # Primary References
 
-PQC Compass is an independent resource. The issuing organisations remain authoritative. Check each publication page for its current status, errata, revisions and related guidance before relying on it.
+Post-Quantum Cryptography Readiness Toolkit is an independent resource. The issuing organisations remain authoritative. Check each publication page for its current status, errata, revisions and related guidance before relying on it.
 
 ## NIST standards and guidance
 
@@ -37,7 +37,7 @@ Use final published standards and applicable protocol profiles for implementatio
 - [ECMA-424, CycloneDX Bill of Materials Specification](https://ecma-international.org/publications-and-standards/standards/ecma-424/), second edition, December 2025. It specifies CycloneDX v1.7 and includes modelling for cryptographic artefacts and dependencies.
 - [CycloneDX Cryptography Registry](https://cyclonedx.org/registry/cryptography/), introduced in CycloneDX v1.7, provides machine-readable definitions for cryptographic algorithm families and elliptic curves.
 
-The CSV supplied in PQC Compass is a simplified human-readable worksheet. It is not a CycloneDX JSON BOM and does not claim conformance with ECMA-424.
+The CSV supplied in the Post-Quantum Cryptography Readiness Toolkit is a simplified human-readable worksheet. It is not a CycloneDX JSON BOM and does not claim conformance with ECMA-424.
 
 ## UAE national and Dubai-level references
 
