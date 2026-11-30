@@ -83,7 +83,7 @@ A Cryptographic Bill of Materials is a structured record of cryptographic compon
 
 For interoperable, machine-readable component records, organisations should review [CycloneDX v1.7, specified in ECMA-424](https://ecma-international.org/publications-and-standards/standards/ecma-424/). The second edition of ECMA-424 was published in December 2025 and includes modelling for cryptographic artefacts and dependencies. The [CycloneDX Cryptography Registry](https://cyclonedx.org/registry/cryptography/) provides machine-readable definitions for algorithm families and elliptic curves.
 
-The CBOM CSV supplied with PQC Compass is a lightweight manual worksheet. It is not a CycloneDX JSON BOM, does not implement the ECMA-424 schema and should not be described as a conformant exchange file. Use it for initial documentation where a simple spreadsheet is appropriate. Use the relevant formal specification when machine-readable exchange and interoperability are required.
+The CBOM CSV supplied with PQC Readiness Toolkit is a lightweight manual worksheet. It is not a CycloneDX JSON BOM, does not implement the ECMA-424 schema and should not be described as a conformant exchange file. Use it for initial documentation where a simple spreadsheet is appropriate. Use the relevant formal specification when machine-readable exchange and interoperability are required.
 
 A useful component-level record may identify:
 - The application, service or parent component that depends on the cryptographic component.
