@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2.1 - 2026-11-30
+
+Updated technical and jurisdictional notes after a repository-wide content and reference review.
+
+### Changes
+- Recorded the withdrawal of the HAWK candidate in the NIST additional digital signature evaluation.
+- Added the NIST source for the updated candidate status.
+- Narrowed the Crypto Discovery Tool description to the coverage stated in the Abu Dhabi Media Office announcement.
+- Updated the content review dates in the affected guidance.
+
+
 ## 2.2.0 - 2026-11-30
 
 Added downloadable Office templates for enterprise PQC readiness and migration.
