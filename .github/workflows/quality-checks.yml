@@ -48,7 +48,7 @@ jobs:
           ROOT = Path(".")
           URL_RE = re.compile(r"""https?://[^\s<>'")\]]+""")
           LINK_RE = re.compile(r"!?(?:\[[^\]]*\])\(([^)]+)\)")
-          OLD_NAME_RE = re.compile(r"pqc\\s+compass", re.IGNORECASE)
+          OLD_NAME_RE = re.compile(r"pqc\s+compass", re.IGNORECASE)
           TEXT_SUFFIXES = {".md", ".csv", ".txt", ".yml", ".yaml", ".json", ".toml", ".xml"}
           EXPECTED_PACK = {
               "PQC_Readiness_Toolkit_Assessment_Report_Template.docx",
