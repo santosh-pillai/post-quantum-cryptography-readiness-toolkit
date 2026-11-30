@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.0 - 2026-11-30
+
+Renamed the project to Post-Quantum Cryptography Readiness Toolkit. Updated the project name across the repository and downloadable templates. The repository URL is being aligned with the new project name.
+
+
 ## 2.2.1 - 2026-11-30
 
 Updated technical and jurisdictional notes after a repository-wide content and reference review.
@@ -40,7 +45,7 @@ Completed a quality review of the repository's technical references, assessment 
 
 ## 2.1.0 - 2026-11-27
 
-Expanded PQC Compass with additional enterprise and industry-specific material.
+Expanded PQC Readiness Toolkit with additional enterprise and industry-specific material.
 
 ### Changes
 - Added Cryptographic Bill of Materials guidance and a component-level template.
