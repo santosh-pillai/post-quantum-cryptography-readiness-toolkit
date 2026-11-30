@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2.0 - 2026-11-30
+
+Added downloadable Office templates for enterprise PQC readiness and migration.
+
+### Changes
+- Added the 13-worksheet Enterprise Readiness Workbook in Excel format.
+- Added Word templates for the readiness assessment report, board briefing, vendor questionnaire, and digital asset assessment and migration checklist.
+- Added a ZIP package containing all five downloadable files.
+- Added a templates directory index and linked the individual downloads from the repository README.
+- Kept Office document properties restricted to the maintainer name, website and LinkedIn profile.
+
 ## 2.1.1 - 2026-11-27
 
 Completed a quality review of the repository's technical references, assessment method, jurisdictional material and internal navigation.
