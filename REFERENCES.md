@@ -17,9 +17,9 @@ PQC Compass is an independent resource. The issuing organisations remain authori
 
 The three FIPS publications listed above are the initial PQC standards finalised in August 2024. NIST continues work on additional algorithms. The status of work in progress should not be confused with a final standard.
 
-- **FIPS 206:** NIST has selected the Falcon signature algorithm for a further standard, FIPS 206. The NIST standardisation page listed FIPS 206 as in development when checked on 2026-11-27.
+- **FIPS 206:** NIST has selected the Falcon signature algorithm for a further standard, FIPS 206. The NIST standardisation page listed FIPS 206 as in development when checked on 2026-11-30.
 - **HQC:** NIST selected HQC for standardisation on 2025-03-11 as an additional key-encapsulation mechanism. Its selection for standardisation is not the same as publication of a final FIPS.
-- **Additional digital signatures:** NIST IR 8610, finalised on 2026-05-14, reports that nine candidate signature schemes were selected to continue to a third round of evaluation. These remain candidates, not approved final standards.
+- **Additional digital signatures:** NIST IR 8610, finalised on 2026-05-14, reports that nine candidates were selected for a third round of evaluation. NIST updated its notice on 2026-07-29 to record that the HAWK development team had withdrawn its candidate following a reported mathematical vulnerability. Check the current NIST candidate information before describing the number of active candidates. These schemes remain candidates, not approved final standards.
 
 Use final published standards and applicable protocol profiles for implementation decisions. Monitor the [NIST PQC standardisation process](https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization) for status changes.
 
@@ -27,6 +27,7 @@ Use final published standards and applicable protocol profiles for implementatio
 
 - [NIST Post-Quantum Cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography)
 - [NIST PQC publications](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications)
+- [NIST update on the third round of additional digital signature candidates](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc)
 - [NIST NCCoE Migration to PQC FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
 - [NIST Cryptographic Standards and Guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
@@ -65,7 +66,7 @@ The NIST FIPS 203 page includes a planning note dated 2025-11-17 about an issue 
 
 The NIST migration FAQ was last updated on 2026-11-05 when this reference list was checked.
 
-**Last checked:** 2026-11-27
+**Last checked:** 2026-11-30
 
 **Author:** Santosh Pillai  
 **Website:** https://santoshpillai.com  
