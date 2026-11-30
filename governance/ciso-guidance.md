@@ -16,7 +16,7 @@ PQC affects more than key establishment. Digital signatures, certificates, ident
 
 NIST has published FIPS 203 for ML-KEM, FIPS 204 for ML-DSA and FIPS 205 for SLH-DSA. NIST IR 8547, published as final in October 2026, describes NIST's transition approach.
 
-NIST continues to develop additional standards. FIPS 206, based on Falcon, remains in development; HQC has been selected for standardisation; and additional signature candidates remain under evaluation. These activities should not be treated as final published standards or deployed product capabilities.
+NIST continues to develop additional standards. FIPS 206, based on Falcon, remains in development; HQC has been selected for standardisation; and additional signature candidates remain under evaluation. NIST updated its notice on 2026-07-29 to record that the HAWK development team had withdrawn its candidate following a reported mathematical vulnerability. These activities should not be treated as final published standards or deployed product capabilities.
 
 A perimeter scan, supplier announcement or single maturity score cannot establish complete enterprise readiness.
 
