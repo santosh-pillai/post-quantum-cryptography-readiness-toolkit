@@ -29,7 +29,7 @@ Use final published standards and applicable protocol profiles for implementatio
 - [NIST PQC publications](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications)
 - [NIST update on the third round of additional digital signature candidates](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc)
 - [NIST NCCoE Migration to PQC FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
-- [NIST Cryptographic Standards and Guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
+- [NIST Cryptographic Standards and Guidelines](https://csrc.nist.gov/Projects/cryptographic-standards-and-guidelines)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 
 ## Cryptographic Bill of Materials and supply-chain references
