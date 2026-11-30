@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions are welcome. The aim is to keep PQC Compass accurate, clear and useful to security and technology professionals.
+Contributions are welcome. The aim is to keep Post-Quantum Cryptography Readiness Toolkit accurate, clear and useful to security and technology professionals.
 
 ## Useful contributions
 
