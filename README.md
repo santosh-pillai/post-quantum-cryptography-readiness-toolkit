@@ -31,6 +31,23 @@ CISOs, security leaders, enterprise architects, solution architects, PKI and cry
 | Understand UAE policy and guidance | [UAE PQC policy and guidance](jurisdictional-guidance/uae-pqc-policy-and-guidance.md) |
 | Assess blockchain and digital asset environments | [Digital assets module](industry-modules/digital-assets/README.md) |
 
+## Downloadable Templates
+
+PQC Compass includes ready-to-use Excel and Word templates for enterprise readiness assessments, governance, supplier due diligence and digital asset migration. Download an individual file or the complete package.
+
+| Resource | Format | Download |
+|---|---|---|
+| Enterprise Readiness Workbook | Excel | [Download XLSX](templates/PQC_Compass_Enterprise_Readiness_Workbook.xlsx) |
+| Readiness Assessment Report Template | Word | [Download DOCX](templates/PQC_Compass_Readiness_Assessment_Report_Template.docx) |
+| Board Briefing Template | Word | [Download DOCX](templates/PQC_Compass_Board_Briefing_Template.docx) |
+| Vendor Assessment Questionnaire | Word | [Download DOCX](templates/PQC_Compass_Vendor_Assessment_Questionnaire.docx) |
+| Digital Asset Assessment and Migration Checklist | Word | [Download DOCX](templates/PQC_Compass_Digital_Asset_Assessment_and_Migration_Checklist.docx) |
+| Complete templates package | ZIP | [Download ZIP](templates/PQC_Compass_Downloadable_Templates_Pack.zip) |
+
+The workbook contains assessment, inventory, supplier, migration, governance and digital asset worksheets. The Word documents are editable starting points. Adapt all templates to the organisation's scope, evidence, risk methodology and applicable obligations before operational use.
+
+See the [templates directory](templates/README.md) for the complete file list.
+
 ## Repository contents
 
 ### Fundamentals
