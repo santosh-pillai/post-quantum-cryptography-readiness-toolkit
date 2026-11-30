@@ -1,0 +1,120 @@
+name: Refresh renamed template assets
+
+on:
+  push:
+    branches:
+      - "template-refresh/**"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Update Office branding and rebuild package
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+          import os
+
+          root = Path("templates")
+          docx_headers = {
+              "PQC_Readiness_Toolkit_Assessment_Report_Template.docx": "PQC READINESS TOOLKIT | ASSESSMENT REPORT",
+              "PQC_Readiness_Toolkit_Board_Briefing_Template.docx": "PQC READINESS TOOLKIT | BOARD BRIEFING",
+              "PQC_Readiness_Toolkit_Digital_Asset_Assessment_and_Migration_Checklist.docx": "PQC READINESS TOOLKIT | DIGITAL ASSET ASSESSMENT",
+              "PQC_Readiness_Toolkit_Vendor_Assessment_Questionnaire.docx": "PQC READINESS TOOLKIT | VENDOR QUESTIONNAIRE",
+          }
+
+          def rewrite_package(path, transform):
+              temporary = path.with_suffix(path.suffix + ".tmp")
+              with ZipFile(path, "r") as source, ZipFile(temporary, "w", ZIP_DEFLATED) as target:
+                  for info in source.infolist():
+                      target.writestr(info, transform(info.filename, source.read(info.filename)))
+              os.replace(temporary, path)
+
+          for filename, header in docx_headers.items():
+              path = root / filename
+              if not path.is_file():
+                  raise SystemExit(f"Missing Word template: {path}")
+              def update_header(member, data, expected=header):
+                  if member == "word/header1.xml":
+                      old = b"PQC COMPASS"
+                      if data.count(old) != 1:
+                          raise ValueError(f"{filename}: expected one legacy header, found {data.count(old)}")
+                      return data.replace(old, expected.encode("utf-8"))
+                  return data
+              rewrite_package(path, update_header)
+
+          workbook = root / "PQC_Readiness_Toolkit_Enterprise_Readiness_Workbook.xlsx"
+          workbook_changes = {
+              "xl/worksheets/sheet1.xml": (b"PQC COMPASS | IMPLEMENTATION WORKBOOK", b"PQC READINESS TOOLKIT | IMPLEMENTATION WORKBOOK", 1),
+              "xl/worksheets/sheet3.xml": (b"PQC COMPASS | READINESS DASHBOARD", b"PQC READINESS TOOLKIT | READINESS DASHBOARD", 1),
+              "xl/theme/theme1.xml": (b"PQC Compass", b"PQC Readiness Toolkit", 3),
+          }
+          def update_workbook(member, data):
+              if member in workbook_changes:
+                  old, new, expected_count = workbook_changes[member]
+                  if data.count(old) != expected_count:
+                      raise ValueError(f"{member}: expected {expected_count} branding strings, found {data.count(old)}")
+                  return data.replace(old, new)
+              return data
+          rewrite_package(workbook, update_workbook)
+
+          bundle = root / "PQC_Readiness_Toolkit_Downloadable_Templates_Pack.zip"
+          assets = [root / name for name in docx_headers] + [workbook]
+          with ZipFile(bundle, "w", ZIP_DEFLATED, compresslevel=9) as archive:
+              for asset in assets:
+                  archive.write(asset, arcname=asset.name)
+
+          # Verify every Office package and the rebuilt bundle before committing.
+          for asset in assets:
+              with ZipFile(asset) as archive:
+                  bad = archive.testzip()
+                  if bad:
+                      raise SystemExit(f"Corrupt Office package {asset}: {bad}")
+                  members = archive.namelist()
+                  if "[Content_Types].xml" not in members:
+                      raise SystemExit(f"Invalid Office package: {asset}")
+                  required = "word/document.xml" if asset.suffix == ".docx" else "xl/workbook.xml"
+                  if required not in members:
+                      raise SystemExit(f"Missing {required} in {asset}")
+                  if asset.suffix == ".docx":
+                      header = archive.read("word/header1.xml").decode("utf-8")
+                      if "PQC COMPASS" in header.upper() or "PQC READINESS TOOLKIT" not in header:
+                          raise SystemExit(f"Word header branding check failed: {asset}")
+                  else:
+                      combined = "".join(archive.read(n).decode("utf-8", "ignore") for n in members if n.endswith(".xml"))
+                      if "PQC COMPASS" in combined.upper():
+                          raise SystemExit("Legacy project name remains in workbook XML")
+          with ZipFile(bundle) as archive:
+              if archive.testzip():
+                  raise SystemExit("Rebuilt template ZIP failed integrity check")
+              actual = {Path(n).name for n in archive.namelist()}
+              expected = {p.name for p in assets}
+              if actual != expected:
+                  raise SystemExit(f"Template ZIP contents mismatch: {actual} != {expected}")
+
+          print("Updated four Word headers, two workbook titles and workbook theme.")
+          print(f"Rebuilt package with {len(assets)} final-name Office files.")
+
+          PY
+
+      - name: Commit refreshed assets to branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add templates/*.docx templates/*.xlsx templates/*.zip
+          if git diff --cached --quiet; then
+            echo "No template asset changes detected."
+            exit 0
+          fi
+          git commit -m "Refresh Office template branding and package contents"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
