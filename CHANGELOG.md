@@ -7,7 +7,7 @@ Updated technical and jurisdictional notes after a repository-wide content and r
 ### Changes
 - Recorded the withdrawal of the HAWK candidate in the NIST additional digital signature evaluation.
 - Added the NIST source for the updated candidate status.
-- Narrowed the Crypto Discovery Tool description to the coverage stated in the Abu Dhabi Media Office announcement.
+- Clarified the Crypto Discovery Tool description and attributed its stated coverage to the Abu Dhabi Media Office announcement.
 - Updated the content review dates in the affected guidance.
 
 
