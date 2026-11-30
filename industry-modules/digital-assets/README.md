@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This module extends PQC Compass to digital asset exchanges, custodians, wallet providers, tokenisation platforms, blockchain infrastructure operators and organisations that depend on public blockchain networks.
+This module extends PQC Readiness Toolkit to digital asset exchanges, custodians, wallet providers, tokenisation platforms, blockchain infrastructure operators and organisations that depend on public blockchain networks.
 
 The module focuses on cryptographic dependencies that affect asset ownership, transaction authorisation, custody, consensus and cross-chain trust. It should be used alongside the main [Enterprise PQC Readiness Assessment](../../assessment/enterprise-readiness-assessment.md), [Cryptographic Inventory Guide](../../inventory/cryptographic-inventory-guide.md) and [Enterprise Migration Roadmap](../../migration/enterprise-migration-roadmap.md).
 
