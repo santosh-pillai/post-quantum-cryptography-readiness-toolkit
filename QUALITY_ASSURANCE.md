@@ -11,7 +11,7 @@ It checks:
 1. **Project identity:** flags legacy project-name references in text files.
 2. **Markdown navigation:** checks relative file links and heading fragments.
 3. **CSV structure:** checks UTF-8 readability, non-empty unique headers and consistent row widths.
-4. **Office documents:** checks DOCX and XLSX ZIP-package integrity and required document parts.
+4. **Office documents:** checks DOCX and XLSX ZIP-package integrity, required document parts, final project branding and the requested creator, website and LinkedIn metadata.
 5. **Download bundle:** checks ZIP integrity and verifies that the bundle contains the five named Office templates.
 6. **External references:** discovers HTTP and HTTPS URLs in text files and checks their HTTP responses.
 
