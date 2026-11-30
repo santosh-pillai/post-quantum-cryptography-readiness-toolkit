@@ -262,7 +262,8 @@ jobs:
                       with urlopen(request, timeout=15) as response:
                           return response.status, response.geturl(), None
                   except HTTPError as exc:
-                      if method == "HEAD" and exc.code in (403, 405, 501):
+                      # Some hosts mis-handle HEAD; confirm every HEAD error with GET.
+                      if method == "HEAD":
                           continue
                       return exc.code, exc.geturl(), str(exc)
                   except (URLError, TimeoutError, socket.timeout, ssl.SSLError, OSError) as exc:
