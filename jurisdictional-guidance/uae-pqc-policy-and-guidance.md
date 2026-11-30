@@ -18,7 +18,7 @@ Organisations should obtain and review the policy and its executive regulation, 
 
 On 22 May 2026, the Abu Dhabi Media Office reported that the UAE Cyber Security Council had partnered with QuantumGate on a national Crypto Discovery Tool. The announcement describes its purpose as supporting cryptographic discovery, inventory management and continuous monitoring across critical national infrastructure.
 
-The initiative is part of the wider national post-quantum migration effort and is intended to provide cryptographic visibility across critical public and private sector entities. It demonstrates the importance placed on cryptographic discovery and evidence-based planning.
+The announcement describes the tool as supporting cryptographic discovery, inventory management and monitoring across critical national infrastructure. It does not establish that every public or private organisation must use the tool.
 
 This announcement should not be interpreted as a universal requirement for every organisation to procure or deploy that particular product. Organisations should follow official direction applicable to their entity and assess discovery methods against their own architecture, risk and assurance requirements.
 
@@ -76,7 +76,7 @@ An unknown or unconfirmed status should remain visible until the organisation ob
 4. [Dubai Electronic Security Center launches new initiatives at GISEC Global 2025, 6 May 2025](https://www.desc.gov.ae/news-post/dubai-electronic-security-center-launches-new-innovative-projects-at-gisec-global-2025/)
 5. [Dubai Law No. 15 of 2024 concerning the Dubai Electronic Security Centre](https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2815%29%20of%202024%20Concerning%20the%20Dubai%20Electronic%20Security%20Centre.html)
 
-**Last checked:** 2026-11-27
+**Last checked:** 2026-11-30
 
 **Author:** Santosh Pillai  
 **Website:** https://santoshpillai.com  
