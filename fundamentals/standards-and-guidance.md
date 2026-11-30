@@ -56,7 +56,7 @@ NIST IR 8547 is NIST's transition approach. Its relevance to a particular organi
 
 - [NIST PQC publications](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/publications)
 - [NIST NCCoE migration FAQ](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/)
-- [NIST cryptographic standards and guidelines](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines)
+- [NIST cryptographic standards and guidelines](https://csrc.nist.gov/Projects/cryptographic-standards-and-guidelines)
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [IETF RFC Editor](https://www.rfc-editor.org/)
 - [ETSI TC CYBER, Quantum-Safe Cryptography activities and standards](https://www.etsi.org/technical-groups/cyber/?id=2325)

@@ -1,0 +1,326 @@
+name: Repository quality checks
+
+on:
+  push:
+    branches:
+      - main
+      - "quality/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-quality:
+    name: Documentation, CSV, Office files and external links
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate repository contents
+        id: quality
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          import csv
+          import json
+          import os
+          import re
+          import socket
+          import ssl
+          import time
+          import zipfile
+          import xml.etree.ElementTree as ET
+
+          ROOT = Path(".")
+          URL_RE = re.compile(r"""https?://[^\s<>'")\]]+""")
+          LINK_RE = re.compile(r"!?(?:\[[^\]]*\])\(([^)]+)\)")
+          OLD_NAME_RE = re.compile(r"pqc\s+compass", re.IGNORECASE)
+          TEXT_SUFFIXES = {".md", ".csv", ".txt", ".yml", ".yaml", ".json", ".toml", ".xml"}
+          EXPECTED_PACK = {
+              "PQC_Readiness_Toolkit_Assessment_Report_Template.docx",
+              "PQC_Readiness_Toolkit_Board_Briefing_Template.docx",
+              "PQC_Readiness_Toolkit_Digital_Asset_Assessment_and_Migration_Checklist.docx",
+              "PQC_Readiness_Toolkit_Enterprise_Readiness_Workbook.xlsx",
+              "PQC_Readiness_Toolkit_Vendor_Assessment_Questionnaire.docx",
+          }
+
+          errors = []
+          warnings = []
+          report = {"markdown_files": 0, "csv_files": 0, "office_files": 0,
+                    "external_urls": 0, "external_url_results": [],
+                    "broken_relative_links": [], "csv_errors": [],
+                    "office_errors": [], "old_name_matches": []}
+
+          def text_files():
+              for path in ROOT.rglob("*"):
+                  if not path.is_file() or ".git" in path.parts:
+                      continue
+                  if path.suffix.lower() not in TEXT_SUFFIXES:
+                      continue
+                  try:
+                      yield path, path.read_text(encoding="utf-8")
+                  except UnicodeDecodeError as exc:
+                      errors.append(f"{path}: invalid UTF-8: {exc}")
+
+          docs = list(text_files())
+          repo_paths = {p.as_posix() for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts}
+
+          # Project identity and Markdown relative links.
+          for path, content in docs:
+              rel = path.as_posix()
+              if OLD_NAME_RE.search(content):
+                  report["old_name_matches"].append(rel)
+              if path.suffix.lower() != ".md":
+                  continue
+              report["markdown_files"] += 1
+              headings = []
+              for line in content.splitlines():
+                  if line.startswith("#"):
+                      heading = re.sub(r"^#{1,6}\s+", "", line).strip().lower()
+                      slug = re.sub(r"[^\w -]", "", heading).replace(" ", "-")
+                      headings.append(slug)
+              for match in LINK_RE.finditer(content):
+                  raw = match.group(1).strip().split()[0].strip("<>")
+                  if not raw or raw.startswith(("http://", "https://", "mailto:", "tel:", "#")):
+                      if raw.startswith("#") and raw[1:] not in headings:
+                          report["broken_relative_links"].append({"file": rel, "target": raw})
+                      continue
+                  parts = urlsplit(raw)
+                  target = unquote(parts.path)
+                  if not target:
+                      continue
+                  candidate = (ROOT / target.lstrip("/")) if target.startswith("/") else (path.parent / target)
+                  candidate = candidate.resolve()
+                  try:
+                      candidate_rel = candidate.relative_to(ROOT.resolve()).as_posix()
+                  except ValueError:
+                      report["broken_relative_links"].append({"file": rel, "target": raw})
+                      continue
+                  if candidate.is_dir():
+                      candidate = candidate / "README.md"
+                      candidate_rel = (Path(candidate_rel) / "README.md").as_posix()
+                  if candidate_rel not in repo_paths:
+                      report["broken_relative_links"].append({"file": rel, "target": raw})
+                      continue
+                  if parts.fragment and candidate.suffix.lower() == ".md":
+                      try:
+                          target_text = candidate.read_text(encoding="utf-8")
+                      except OSError:
+                          target_text = ""
+                      target_headings = []
+                      for line in target_text.splitlines():
+                          if line.startswith("#"):
+                              heading = re.sub(r"^#{1,6}\s+", "", line).strip().lower()
+                              target_headings.append(re.sub(r"[^\w -]", "", heading).replace(" ", "-"))
+                      if unquote(parts.fragment) not in target_headings:
+                          report["broken_relative_links"].append({"file": rel, "target": raw})
+
+          if report["old_name_matches"]:
+              errors.append("Legacy project name found in: " + ", ".join(report["old_name_matches"]))
+          if report["broken_relative_links"]:
+              errors.append(f"{len(report['broken_relative_links'])} broken relative Markdown link(s)")
+
+          # CSV structure.
+          for path, content in docs:
+              if path.suffix.lower() != ".csv":
+                  continue
+              report["csv_files"] += 1
+              try:
+                  rows = list(csv.reader(content.splitlines()))
+                  rows = [row for row in rows if any(cell.strip() for cell in row)]
+                  if not rows:
+                      raise ValueError("empty CSV")
+                  header = rows[0]
+                  if any(not cell.strip() for cell in header):
+                      raise ValueError("blank header field")
+                  if len(set(header)) != len(header):
+                      raise ValueError("duplicate header field")
+                  mismatches = [i + 1 for i, row in enumerate(rows[1:], start=1) if len(row) != len(header)]
+                  if mismatches:
+                      raise ValueError(f"row width differs from {len(header)} columns at row(s) {mismatches}")
+              except Exception as exc:
+                  report["csv_errors"].append({"file": path.as_posix(), "error": str(exc)})
+          if report["csv_errors"]:
+              errors.append(f"{len(report['csv_errors'])} CSV validation error(s)")
+
+          # Validate Office Open XML files and the downloadable bundle.
+          for path in ROOT.rglob("*"):
+              if not path.is_file() or path.suffix.lower() not in {".docx", ".xlsx"}:
+                  continue
+              report["office_files"] += 1
+              try:
+                  with zipfile.ZipFile(path) as archive:
+                      bad_member = archive.testzip()
+                      if bad_member:
+                          raise ValueError(f"corrupt ZIP member: {bad_member}")
+                      names = set(archive.namelist())
+                      required = {"[Content_Types].xml"}
+                      if path.suffix.lower() == ".docx":
+                          required.add("word/document.xml")
+                      else:
+                          required.add("xl/workbook.xml")
+                      missing = required - names
+                      if missing:
+                          raise ValueError(f"missing Office package entries: {sorted(missing)}")
+                      legacy_members = []
+                      for member in archive.namelist():
+                          if member.endswith(".xml"):
+                              xml_text = archive.read(member).decode("utf-8", "ignore")
+                              if OLD_NAME_RE.search(xml_text):
+                                  legacy_members.append(member)
+                      if legacy_members:
+                          raise ValueError(f"legacy project branding remains in: {legacy_members}")
+                      core = archive.read("docProps/core.xml").decode("utf-8", "ignore")
+                      custom = archive.read("docProps/custom.xml").decode("utf-8", "ignore")
+                      if "<dc:creator>Santosh Pillai</dc:creator>" not in core:
+                          raise ValueError("creator metadata must be Santosh Pillai")
+                      if "name=" + chr(34) + "Website" + chr(34) not in custom or "https://santoshpillai.com" not in custom:
+                          raise ValueError("Website custom metadata is missing or incorrect")
+                      if "name=" + chr(34) + "LinkedIn" + chr(34) not in custom or "https://www.linkedin.com/in/santhoshk1/" not in custom:
+                          raise ValueError("LinkedIn custom metadata is missing or incorrect")
+                      if path.suffix.lower() == ".xlsx":
+                          spreadsheet_ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+                          workbook_xml = ET.fromstring(archive.read("xl/workbook.xml"))
+                          sheet_count = len(workbook_xml.findall(".//" + spreadsheet_ns + "sheet"))
+                          if sheet_count != 13:
+                              raise ValueError(f"expected 13 workbook sheets, found {sheet_count}")
+                          formula_count = 0
+                          formula_errors = []
+                          for member in archive.namelist():
+                              if member.startswith("xl/worksheets/sheet") and member.endswith(".xml"):
+                                  sheet_xml = ET.fromstring(archive.read(member))
+                                  formula_count += len(sheet_xml.findall(".//" + spreadsheet_ns + "f"))
+                                  formula_errors.extend(
+                                      cell.attrib.get("r", "unknown")
+                                      for cell in sheet_xml.findall(".//" + spreadsheet_ns + "c")
+                                      if cell.attrib.get("t") == "e"
+                                  )
+                          if formula_count != 42:
+                              raise ValueError(f"expected 42 workbook formulas, found {formula_count}")
+                          if formula_errors:
+                              raise ValueError(f"cached formula error cells found: {formula_errors}")
+              except Exception as exc:
+                  report["office_errors"].append({"file": path.as_posix(), "error": str(exc)})
+
+          pack = ROOT / "templates/PQC_Readiness_Toolkit_Downloadable_Templates_Pack.zip"
+          if pack.exists():
+              try:
+                  with zipfile.ZipFile(pack) as archive:
+                      bad_member = archive.testzip()
+                      if bad_member:
+                          raise ValueError(f"corrupt ZIP member: {bad_member}")
+                      actual = {Path(name).name for name in archive.namelist() if name.lower().endswith((".docx", ".xlsx"))}
+                      missing = EXPECTED_PACK - actual
+                      extra = actual - EXPECTED_PACK
+                      if missing or extra:
+                          raise ValueError(f"bundle mismatch; missing={sorted(missing)}, unexpected={sorted(extra)}")
+                      for filename in EXPECTED_PACK:
+                          if archive.read(filename) != (ROOT / "templates" / filename).read_bytes():
+                              raise ValueError(f"bundle copy does not match repository file: {filename}")
+              except Exception as exc:
+                  report["office_errors"].append({"file": pack.as_posix(), "error": str(exc)})
+          else:
+              report["office_errors"].append({"file": pack.as_posix(), "error": "downloadable template ZIP is missing"})
+
+          if report["office_errors"]:
+              errors.append(f"{len(report['office_errors'])} Office file or bundle validation error(s)")
+
+          # External HTTP(S) links. Definite 404/410 responses fail; access controls,
+          # rate limits and transient network failures are reported as warnings.
+          urls = {}
+          for path, content in docs:
+              if path.suffix.lower() not in {".md", ".csv", ".txt"}:
+                  continue
+              for match in URL_RE.findall(content):
+                  url = match.rstrip(".,;:")
+                  if url:
+                      urls.setdefault(url, set()).add(path.as_posix())
+          report["external_urls"] = len(urls)
+          if not urls:
+              errors.append("No external URLs were discovered; URL extraction may be broken")
+
+          def check_url(url):
+              headers = {"User-Agent": "PQC-Readiness-Toolkit-Link-Audit/1.0"}
+              for method in ("HEAD", "GET"):
+                  try:
+                      request = Request(url, headers=headers, method=method)
+                      with urlopen(request, timeout=15) as response:
+                          return response.status, response.geturl(), None
+                  except HTTPError as exc:
+                      # Some hosts mis-handle HEAD; confirm every HEAD error with GET.
+                      if method == "HEAD":
+                          continue
+                      return exc.code, exc.geturl(), str(exc)
+                  except (URLError, TimeoutError, socket.timeout, ssl.SSLError, OSError) as exc:
+                      if method == "HEAD":
+                          continue
+                      return None, None, str(exc)
+              return None, None, "no HTTP response"
+
+          for index, (url, sources) in enumerate(sorted(urls.items()), start=1):
+              status, final_url, detail = check_url(url)
+              if status in (404, 410):
+                  outcome = "BROKEN"
+                  errors.append(f"External URL returned HTTP {status}: {url}")
+              elif status is not None and 200 <= status < 400:
+                  outcome = "PASS"
+              else:
+                  outcome = "CHECK"
+                  warnings.append(f"External URL could not be conclusively checked ({status or 'no response'}): {url}")
+              report["external_url_results"].append({
+                  "url": url, "outcome": outcome, "status": status,
+                  "final_url": final_url, "sources": sorted(sources), "details": detail
+              })
+              print(f"[{index}/{len(urls)}] {outcome} {status or 'NO STATUS'} {url}")
+              time.sleep(0.1)
+
+          report["errors"] = errors
+          report["warnings"] = warnings
+          Path("quality-report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as out:
+                  out.write("# Repository quality report\n\n")
+                  out.write(f"- Markdown files: **{report['markdown_files']}**\n")
+                  out.write(f"- CSV files: **{report['csv_files']}**\n")
+                  out.write(f"- Office files: **{report['office_files']}**\n")
+                  out.write(f"- External URLs discovered: **{report['external_urls']}**\n")
+                  out.write(f"- Errors: **{len(errors)}**\n")
+                  out.write(f"- Warnings: **{len(warnings)}**\n\n")
+                  if errors:
+                      out.write("## Errors\n" + "".join(f"- {item}\n" for item in errors) + "\n")
+                  if warnings:
+                      out.write("## Warnings\n" + "".join(f"- {item}\n" for item in warnings) + "\n")
+                  out.write("| URL result | HTTP | URL | Source files |\n|---|---:|---|---|\n")
+                  for item in report["external_url_results"]:
+                      out.write(f"| {item['outcome']} | {item['status'] or ''} | {item['url']} | {', '.join(item['sources'])} |\n")
+
+          print(f"Scanned {report['markdown_files']} Markdown, {report['csv_files']} CSV, "
+                f"{report['office_files']} Office files and {report['external_urls']} external URLs.")
+          if errors:
+              raise SystemExit("Repository quality checks failed. See the job summary and quality-report.json.")
+          PY
+
+      - name: Upload detailed quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-quality-report
+          path: quality-report.json
+          if-no-files-found: warn

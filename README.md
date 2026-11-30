@@ -105,7 +105,7 @@ Do not place private keys, credentials, secrets, personal data or confidential o
 
 ## Maintenance
 
-This repository deliberately avoids software dependencies and runtime components. Maintenance is focused on reviewing standards references, technical guidance and templates. See [MAINTENANCE.md](MAINTENANCE.md).
+This repository deliberately avoids software dependencies and runtime components. Maintenance is focused on reviewing standards references, technical guidance and templates. See [MAINTENANCE.md](MAINTENANCE.md). Automated repository checks and release validation are documented in [QUALITY_ASSURANCE.md](QUALITY_ASSURANCE.md).
 
 ## Author
 
