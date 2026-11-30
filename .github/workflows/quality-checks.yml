@@ -176,6 +176,22 @@ jobs:
                       missing = required - names
                       if missing:
                           raise ValueError(f"missing Office package entries: {sorted(missing)}")
+                      legacy_members = []
+                      for member in archive.namelist():
+                          if member.endswith(".xml"):
+                              xml_text = archive.read(member).decode("utf-8", "ignore")
+                              if OLD_NAME_RE.search(xml_text):
+                                  legacy_members.append(member)
+                      if legacy_members:
+                          raise ValueError(f"legacy project branding remains in: {legacy_members}")
+                      core = archive.read("docProps/core.xml").decode("utf-8", "ignore")
+                      custom = archive.read("docProps/custom.xml").decode("utf-8", "ignore")
+                      if "<dc:creator>Santosh Pillai</dc:creator>" not in core:
+                          raise ValueError("creator metadata must be Santosh Pillai")
+                      if "name=" + chr(34) + "Website" + chr(34) not in custom or "https://santoshpillai.com" not in custom:
+                          raise ValueError("Website custom metadata is missing or incorrect")
+                      if "name=" + chr(34) + "LinkedIn" + chr(34) not in custom or "https://www.linkedin.com/in/santhoshk1/" not in custom:
+                          raise ValueError("LinkedIn custom metadata is missing or incorrect")
               except Exception as exc:
                   report["office_errors"].append({"file": path.as_posix(), "error": str(exc)})
 
