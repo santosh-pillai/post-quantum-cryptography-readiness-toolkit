@@ -18,7 +18,7 @@ Organisations should obtain and review the policy and its executive regulation, 
 
 On 22 May 2026, the Abu Dhabi Media Office reported that the UAE Cyber Security Council had partnered with QuantumGate on a national Crypto Discovery Tool. The announcement describes its purpose as supporting cryptographic discovery, inventory management and continuous monitoring across critical national infrastructure.
 
-The announcement describes the tool as supporting cryptographic discovery, inventory management and monitoring across critical national infrastructure. It does not establish that every public or private organisation must use the tool.
+The Abu Dhabi Media Office says the tool is intended to help critical public and private sector entities plan and carry out a structured transition by providing visibility across their digital infrastructures. The announcement also describes a consolidated view of the national cryptographic posture through the National Cybersecurity Index platform.
 
 This announcement should not be interpreted as a universal requirement for every organisation to procure or deploy that particular product. Organisations should follow official direction applicable to their entity and assess discovery methods against their own architecture, risk and assurance requirements.
 
