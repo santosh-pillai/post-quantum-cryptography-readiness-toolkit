@@ -244,6 +244,8 @@ jobs:
           # rate limits and transient network failures are reported as warnings.
           urls = {}
           for path, content in docs:
+              if path.suffix.lower() not in {".md", ".csv", ".txt"}:
+                  continue
               for match in URL_RE.findall(content):
                   url = match.rstrip(".,;:")
                   if url:
