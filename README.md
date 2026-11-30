@@ -1,7 +1,7 @@
-# PQC Compass
-## Enterprise Post-Quantum Cryptography Readiness and Migration
+# Post-Quantum Cryptography Readiness Toolkit
+## Enterprise Guidance, Assessment and Migration Resources
 
-PQC Compass is a practical reference for organisations preparing for the transition to post-quantum cryptography. It brings assessment guidance, cryptographic inventory resources, supplier questions, architecture considerations and migration planning into one place.
+The Post-Quantum Cryptography Readiness Toolkit is a practical reference for organisations preparing for the transition to post-quantum cryptography. It brings assessment guidance, cryptographic inventory resources, supplier questions, architecture considerations and migration planning into one place.
 
 The material is written for security and technology teams that need to understand where cryptography is used, what needs attention and how to plan a controlled transition.
 
@@ -33,16 +33,16 @@ CISOs, security leaders, enterprise architects, solution architects, PKI and cry
 
 ## Downloadable Templates
 
-PQC Compass includes ready-to-use Excel and Word templates for enterprise readiness assessments, governance, supplier due diligence and digital asset migration. Download an individual file or the complete package.
+PQC Readiness Toolkit includes ready-to-use Excel and Word templates for enterprise readiness assessments, governance, supplier due diligence and digital asset migration. Download an individual file or the complete package.
 
 | Resource | Format | Download |
 |---|---|---|
-| Enterprise Readiness Workbook | Excel | [Download XLSX](templates/PQC_Compass_Enterprise_Readiness_Workbook.xlsx) |
-| Readiness Assessment Report Template | Word | [Download DOCX](templates/PQC_Compass_Readiness_Assessment_Report_Template.docx) |
-| Board Briefing Template | Word | [Download DOCX](templates/PQC_Compass_Board_Briefing_Template.docx) |
-| Vendor Assessment Questionnaire | Word | [Download DOCX](templates/PQC_Compass_Vendor_Assessment_Questionnaire.docx) |
-| Digital Asset Assessment and Migration Checklist | Word | [Download DOCX](templates/PQC_Compass_Digital_Asset_Assessment_and_Migration_Checklist.docx) |
-| Complete templates package | ZIP | [Download ZIP](templates/PQC_Compass_Downloadable_Templates_Pack.zip) |
+| Enterprise Readiness Workbook | Excel | [Download XLSX](templates/PQC_Readiness_Toolkit_Enterprise_Readiness_Workbook.xlsx) |
+| Readiness Assessment Report Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Readiness_Assessment_Report_Template.docx) |
+| Board Briefing Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Board_Briefing_Template.docx) |
+| Vendor Assessment Questionnaire | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Vendor_Assessment_Questionnaire.docx) |
+| Digital Asset Assessment and Migration Checklist | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Digital_Asset_Assessment_and_Migration_Checklist.docx) |
+| Complete templates package | ZIP | [Download ZIP](templates/PQC_Readiness_Toolkit_Downloadable_Templates_Pack.zip) |
 
 The workbook contains assessment, inventory, supplier, migration, governance and digital asset worksheets. The Word documents are editable starting points. Adapt all templates to the organisation's scope, evidence, risk methodology and applicable obligations before operational use.
 
@@ -91,7 +91,7 @@ The digital assets module extends the enterprise method to wallets, custody, tra
 
 ## Scope and limitations
 
-PQC Compass is an independent assessment and planning resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation, service or product is quantum-safe.
+PQC Readiness Toolkit is an independent assessment and planning resource. It is not a cryptographic implementation, automated scanner, certification scheme, compliance attestation or guarantee of security. It does not establish that an organisation, service or product is quantum-safe.
 
 The quality of an assessment depends on its scope, evidence and the experience of the people conducting it. A perimeter TLS check, partial inventory or general supplier statement cannot establish complete cryptographic exposure or readiness.
 
