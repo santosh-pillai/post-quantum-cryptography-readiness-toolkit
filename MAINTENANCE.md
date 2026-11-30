@@ -2,7 +2,7 @@
 
 ## Project scope
 
-PQC Compass is a document and template repository. It does not contain a scanner, agent, hosted service, executable cryptographic component, software package or API integration.
+Post-Quantum Cryptography Readiness Toolkit is a document and template repository. It does not contain a scanner, agent, hosted service, executable cryptographic component, software package or API integration.
 
 Maintenance is focused on the accuracy of the written guidance, standards references, templates and links. The repository does not require package updates or routine software vulnerability patching.
 
