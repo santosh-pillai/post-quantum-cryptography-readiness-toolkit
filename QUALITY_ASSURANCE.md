@@ -13,7 +13,7 @@ It checks:
 3. **CSV structure:** checks UTF-8 readability, non-empty unique headers and consistent row widths.
 4. **Office documents:** checks DOCX and XLSX ZIP-package integrity, required document parts, final project branding and the requested creator, website and LinkedIn metadata. The workbook check also verifies its 13 worksheets, 42 formulas and absence of cached formula-error cells.
 5. **Download bundle:** checks ZIP integrity, verifies that the bundle contains the five named Office templates and confirms each packaged file is byte-for-byte identical to its repository counterpart.
-6. **External references:** discovers HTTP and HTTPS URLs in text files and checks their HTTP responses.
+6. **External references:** discovers HTTP and HTTPS URLs in Markdown, CSV and plain-text documentation and checks their HTTP responses.
 
 Each run uploads a JSON report as the `repository-quality-report` artifact and publishes a summary in the Actions run.
 
