@@ -33,20 +33,21 @@ CISOs, security leaders, enterprise architects, solution architects, PKI and cry
 
 ## Downloadable Templates
 
-Post-Quantum Cryptography Readiness Toolkit includes ready-to-use Excel and Word templates for enterprise readiness assessments, governance, supplier due diligence and digital asset migration. Download an individual file or the complete package.
+The toolkit includes editable Excel and Word templates for enterprise readiness assessment, asset discovery, supplier due diligence, reporting and executive communication. The recommended workflow is to assess readiness, document assets and migration actions, evaluate suppliers, report findings and brief leadership.
 
-| Resource | Format | Download |
-|---|---|---|
-| Enterprise Readiness Workbook | Excel | [Download XLSX](templates/PQC_Readiness_Toolkit_Enterprise_Readiness_Workbook.xlsx) |
-| Readiness Assessment Report Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Assessment_Report_Template.docx) |
-| Board Briefing Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Board_Briefing_Template.docx) |
-| Vendor Assessment Questionnaire | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Vendor_Assessment_Questionnaire.docx) |
-| Digital Asset Assessment and Migration Checklist | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Digital_Asset_Assessment_and_Migration_Checklist.docx) |
-| Complete templates package | ZIP | [Download ZIP](templates/PQC_Readiness_Toolkit_Downloadable_Templates_Pack.zip) |
+| Workflow order | Resource | Format | Download |
+|---:|---|---|---|
+| 1 | Enterprise Readiness Workbook | Excel | [Download XLSX](templates/PQC_Readiness_Toolkit_Enterprise_Readiness_Workbook.xlsx) |
+| 2 | Digital Asset Assessment and Migration Checklist | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Digital_Asset_Assessment_and_Migration_Checklist.docx) |
+| 3 | Vendor Assessment Questionnaire | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Vendor_Assessment_Questionnaire.docx) |
+| 4 | Readiness Assessment Report Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Assessment_Report_Template.docx) |
+| 5 | Board Briefing Template | Word | [Download DOCX](templates/PQC_Readiness_Toolkit_Board_Briefing_Template.docx) |
+
+[Download all five templates as a ZIP package](templates/PQC_Readiness_Toolkit_Downloadable_Templates_Pack.zip).
 
 The workbook contains assessment, inventory, supplier, migration, governance and digital asset worksheets. The Word documents are editable starting points. Adapt all templates to the organisation's scope, evidence, risk methodology and applicable obligations before operational use.
 
-See the [templates directory](templates/README.md) for the complete file list.
+See the [templates directory](templates/README.md) for the complete file list and usage sequence.
 
 ## Repository contents
 
